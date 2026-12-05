@@ -10,6 +10,7 @@ from dub.types import (
     current_exclude_none,
     serialize_with_info,
 )
+from dub.types.basemodel import current_filtered_dump
 from dub.utils import FieldMetadata, QueryParamMetadata
 from enum import Enum
 import pydantic
@@ -72,7 +73,7 @@ class ListPartnersRequestTypedDict(TypedDict):
     tenant_id: NotRequired[str]
     r"""Filter the partner list based on the partner's `tenantId`. The value must be a string. Combines with the other filters."""
     search: NotRequired[str]
-    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported."""
+    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported. Wrap the query in double quotes to match whole words only, so `\"john\"` does not match `johnny`."""
     page: NotRequired[int]
     r"""The page number for pagination. The first page is `1`."""
     page_size: NotRequired[int]
@@ -130,7 +131,7 @@ class ListPartnersRequest(BaseModel):
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported."""
+    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported. Wrap the query in double quotes to match whole words only, so `\"john\"` does not match `johnny`."""
 
     page: Annotated[
         Optional[int],
@@ -165,12 +166,13 @@ class ListPartnersRequest(BaseModel):
             ]
         )
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
 
@@ -275,12 +277,13 @@ class Links(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(["clicks", "leads", "conversions", "sales", "saleAmount"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
 
@@ -342,12 +345,13 @@ class Application(BaseModel):
 
     def serialize_model(self, handler):
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
 
@@ -750,12 +754,13 @@ class ListPartnersResponseBody(BaseModel):
             ]
         )
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
