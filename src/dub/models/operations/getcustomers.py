@@ -40,7 +40,7 @@ class GetCustomersRequestTypedDict(TypedDict):
     external_id: NotRequired[str]
     r"""A case-sensitive filter on the list based on the customer's `externalId` field. The value must be a string. Takes precedence over `search`."""
     search: NotRequired[str]
-    r"""A search query to filter customers by email, name, or customer ID (`cus_...`). If `email` or `externalId` is provided, this will be ignored."""
+    r"""A search query to filter customers by email, name, external ID, or customer ID. A query that equals a customer's `externalId` returns only that customer. Queries starting with `cus_` exact-match the customer's Dub ID or Stripe customer ID. Wrap the query in double quotes to match whole words only, so `\"84641\"` does not match the external ID `846412`. If `email` or `externalId` is provided, this will be ignored."""
     country: NotRequired[str]
     r"""A filter on the list based on the customer's `country` field."""
     link_id: NotRequired[str]
@@ -83,7 +83,7 @@ class GetCustomersRequest(BaseModel):
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""A search query to filter customers by email, name, or customer ID (`cus_...`). If `email` or `externalId` is provided, this will be ignored."""
+    r"""A search query to filter customers by email, name, external ID, or customer ID. A query that equals a customer's `externalId` returns only that customer. Queries starting with `cus_` exact-match the customer's Dub ID or Stripe customer ID. Wrap the query in double quotes to match whole words only, so `\"84641\"` does not match the external ID `846412`. If `email` or `externalId` is provided, this will be ignored."""
 
     country: Annotated[
         Optional[str],

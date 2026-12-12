@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: ab657d60-207e-43a4-8cc8-692a672950ed
 management:
-  docChecksum: df62067bd27018c46aa4b0bd0b4ed8a7
+  docChecksum: 62a6754337e9ae5e350890bff0efd1f9
   docVersion: 0.0.1
   speakeasyVersion: 1.805.0
   generationVersion: 2.954.8
-  releaseVersion: 0.40.0
-  configChecksum: 40ae14a810711d16b4a43a45eebe8e97
+  releaseVersion: 0.40.1
+  configChecksum: 7815e8f73573927ca9b09a74e19a25cc
   repoURL: https://github.com/dubinc/dub-python.git
   installationURL: https://github.com/dubinc/dub-python.git
   published: true
 persistentEdits:
-  generation_id: 4427338a-30b9-4ec4-82f0-7cd545d41228
-  pristine_commit_hash: 25e6d7f6ed5b54f48a68c471c4259bdb34c4afab
-  pristine_tree_hash: b109287699386320f5bb190397ab845059fb4f7e
+  generation_id: 106489e2-cbe8-4d63-974e-0055e762b877
+  pristine_commit_hash: 4c9afe4be73314a5806013baccf81beb3d99aa99
+  pristine_tree_hash: 164b7533b25ecf23e84a1239bb1c5db8ac5d6db1
 features:
   python:
     acceptHeaders: 3.0.0
@@ -119,8 +119,8 @@ trackedFiles:
     pristine_git_object: 0b8e49c1cb8c463cb2367556d5e45ae132d732f6
   docs/models/components/analyticstriggers.md:
     id: d6ea103c1c6f
-    last_write_checksum: sha1:1dd3c3f5b22c7f12c56d9e7df32aed67b0cd4d36
-    pristine_git_object: b9b04702edb5ee0eaceda0ae0055c9368db7b1de
+    last_write_checksum: sha1:fcd7e5cc959ecead5fe08d4299452217cdca1aee
+    pristine_git_object: 52befde8ffd077a83ad164929de7a6e87819c158
   docs/models/components/application.md:
     id: eaa211cc7a8e
     last_write_checksum: sha1:79d8d604d1d3573dac13b3e42152fe75ca257730
@@ -129,10 +129,18 @@ trackedFiles:
     id: ee1bc4f1d53a
     last_write_checksum: sha1:2070010ca4fb7ec2df80a74c4af2a16737f5b828
     pristine_git_object: aa50922f9ba7a1956c8444ade35f990e67b55df9
+  docs/models/components/attachments.md:
+    id: 2dcb727378a7
+    last_write_checksum: sha1:645658c94f2889a7b71714a2dc33b574cbc26d4d
+    pristine_git_object: dea1998923cdbed85f7e7fd63abb0f6f328ad590
   docs/models/components/bannedreason.md:
     id: eb4634d015bd
     last_write_checksum: sha1:9859c3158bd13478d50f9cae151958309597e996
     pristine_git_object: b7bde14972db316ada1e8cea7db843586bc3f20b
+  docs/models/components/categories.md:
+    id: cb259ddbde86
+    last_write_checksum: sha1:d3a1f4e32b65d6f9a522e7dbd5dde7a45f61f054
+    pristine_git_object: 739d2527c0e4cf5d0729bcd6762d468d9d773e88
   docs/models/components/city.md:
     id: cbd6abdec0ac
     last_write_checksum: sha1:945338a0840e82a8be6c864c1c2bf4d5d7a852ea
@@ -143,8 +151,8 @@ trackedFiles:
     pristine_git_object: 2f44acb95238ac8c9c7ad1fe0fc52bafca2b5981
   docs/models/components/code.md:
     id: ee3d6f2d513e
-    last_write_checksum: sha1:cb6310900d7a93aec314e38e253984f2f3d9d61d
-    pristine_git_object: 5470fc2e5e2f96ef41911e188eea7f8df08723f7
+    last_write_checksum: sha1:7c3aec376b448a6250890c456206c8e0ade424e3
+    pristine_git_object: b841717f49e8b8df74ffb6fe75c686e51def0339
   docs/models/components/color.md:
     id: f835b2466388
     last_write_checksum: sha1:bc611b20c5abc5cac7634673e4c13a492126925c
@@ -241,6 +249,10 @@ trackedFiles:
     id: e447e0aab27b
     last_write_checksum: sha1:c1e69015c3a43fb52a4b8d3a9bc34cfedfec9b29
     pristine_git_object: 7a6d910c4b099e5f467c527286a3e61462151faf
+  docs/models/components/identityverificationstatus.md:
+    id: d60bb91e1442
+    last_write_checksum: sha1:5096315fee6a308b0b69996e120b8659d0390d93
+    pristine_git_object: 880e248a99831259d137d64aa1824def6e78250e
   docs/models/components/leadcreatedevent.md:
     id: fd77a5bd3117
     last_write_checksum: sha1:3c9eecfadbafdf6e7c1edaac4079e6b4205390dc
@@ -317,6 +329,34 @@ trackedFiles:
     id: 2842030da4b7
     last_write_checksum: sha1:ba76b9d682378ffb6c3019ae76a326a19cbebb42
     pristine_git_object: 9374fbdfa5ba93e1d42aefedacb36da4ac6aa874
+  docs/models/components/messagereceivedevent.md:
+    id: e789885e23c8
+    last_write_checksum: sha1:1c164a559cc7df53b5899485ca3b50f1910369d0
+    pristine_git_object: 08066264b01cc0f8f9cbff6603b8945c822da22e
+  docs/models/components/messagereceivedeventdata.md:
+    id: d80002291888
+    last_write_checksum: sha1:130a25b6fc0894e58787559dfe06856e0a5f8ac6
+    pristine_git_object: 844d53802017aa327b5231d2eaa8218deac9296a
+  docs/models/components/messagereceivedeventevent.md:
+    id: 22a2de942ce4
+    last_write_checksum: sha1:2f45a487b773993d04bce580333909ceaef6378c
+    pristine_git_object: 55a4a838a9f1a5047c237ee59c4378afe0279502
+  docs/models/components/messagereceivedeventpartner.md:
+    id: 7d6f36d7af21
+    last_write_checksum: sha1:6cc9d141fb39fe4f7cdf3506d2152583698634e9
+    pristine_git_object: 5366f5ef3b91b48af3ee17fcdd9ac07b9d4e453d
+  docs/models/components/monthlytraffic.md:
+    id: 4acf802a614e
+    last_write_checksum: sha1:16438ba8079b3b063014fd71c48db9751052721f
+    pristine_git_object: 306b91d0c85cd951915ac61ca25f9a1c835e15ff
+  docs/models/components/networkpartner.md:
+    id: 027cafc54d54
+    last_write_checksum: sha1:446613d7e378156b696087817fab34c571eb52f3
+    pristine_git_object: 7eef6165e1bf1f0928cab2a7b8e5fc61241bc27a
+  docs/models/components/networkpartnertype.md:
+    id: 67524cd51fcc
+    last_write_checksum: sha1:28254d708c3113acfd0421d21b1314e42236cd67
+    pristine_git_object: 60704005de4b65b7b000eb941541dcf4ce28982f
   docs/models/components/networkstatus.md:
     id: 93522867ab71
     last_write_checksum: sha1:fbfdc1facfb094d65ffef80c42c2452b5fe5ca59
@@ -347,12 +387,16 @@ trackedFiles:
     pristine_git_object: 491c40556703b738d7430a2b9a29e705a21a5685
   docs/models/components/partnerenrolledeventdata.md:
     id: 505d7bbbf137
-    last_write_checksum: sha1:4534c9b8cc7f06c33b2cc69fa36c6f97e0c90ecb
-    pristine_git_object: 4c9fdd2ecf90c3cd1411c459cefbf3a33f7b683b
+    last_write_checksum: sha1:5c83747fd52a98a18075ef51aed7b033aabe0e7a
+    pristine_git_object: a82fa8cb6da6ff842b595f3c6d3f4e0064096de1
   docs/models/components/partnerenrolledeventevent.md:
     id: 2e4e0307fc74
     last_write_checksum: sha1:c6f25e24c6562e32d162bd2247aa84215b256b51
     pristine_git_object: 238bfa2e220756b1e6001ebcabf5cc7aad60b26e
+  docs/models/components/partnerenrolledeventnetworkstatus.md:
+    id: decbe8cb2436
+    last_write_checksum: sha1:90f85a6c4f4979e6ecdddf046abcc465b7251919
+    pristine_git_object: 985a53e2123dde7cff8d1728ce5812b6aee220ab
   docs/models/components/partnermergedevent.md:
     id: 28ab0d32317f
     last_write_checksum: sha1:9db0f99f571bbc17b0c337e853716749bdda8ed7
@@ -367,8 +411,16 @@ trackedFiles:
     pristine_git_object: d56f2311f2596fc5bdfb08d20765c35d8a1f4ef6
   docs/models/components/platforms.md:
     id: a4d438619a1e
-    last_write_checksum: sha1:a56a455b449e02eab6fbdd6243e9bba831c39d70
-    pristine_git_object: b55b2128e632617e57dccf40c8c7d4aab556ec43
+    last_write_checksum: sha1:eed8fb34f9dee5ef92f9f52ace000dc6fed37452
+    pristine_git_object: f61a0e4ea86cedee1863bbc1fa749e8c2a3bd9da
+  docs/models/components/preferredearningstructures.md:
+    id: 1a73f4be048a
+    last_write_checksum: sha1:270f57c01c53fd25faadf355e8a3e9113f3edf09
+    pristine_git_object: 0e2247edf01221616e1fdcc86d644ddc3d794cfb
+  docs/models/components/profiletype.md:
+    id: 6e476a455ff2
+    last_write_checksum: sha1:4e1d7005efbbb95cd86cac9af98a6b54339b2ba4
+    pristine_git_object: 916fe75b08e46f3b1a5c634a086cf7917fb2ec3a
   docs/models/components/programapplicationcreatedevent.md:
     id: 888e82619cb3
     last_write_checksum: sha1:f900afc60f7be3155367d05a2386bad4706274ae
@@ -395,8 +447,12 @@ trackedFiles:
     pristine_git_object: e7d02d17b29b94623df9be18db316855d172dfb9
   docs/models/components/programapplicationcreatedeventpartner.md:
     id: b6b7d5584526
-    last_write_checksum: sha1:eb25bb88286e28ddbec826a5a8676e49659cf380
-    pristine_git_object: 73d4ae259feb90b565371b77a90701b225ca25b1
+    last_write_checksum: sha1:03269472aed85ec4514df24a414ff0cdf68305a9
+    pristine_git_object: 3a48808ab605c911359d66e3fec77988a7efeb44
+  docs/models/components/programapplicationcreatedeventplatforms.md:
+    id: dcc0b3c4f772
+    last_write_checksum: sha1:03ebf808983fce2ed46b84e3dc72d0a15b3b42c5
+    pristine_git_object: 41ab7cae7f572bf4d2fbb21579c320e06561d48d
   docs/models/components/programapplicationcreatedeventstatus.md:
     id: e220d373cc54
     last_write_checksum: sha1:e8b4ddcc1cd9c5eac07c6f59a4886ae66f9f0f79
@@ -477,6 +533,10 @@ trackedFiles:
     id: ea75c97c537d
     last_write_checksum: sha1:8a1c9325e9922051e9520c3027a34bc3579a09ee
     pristine_git_object: e024c60016a0db4b1858025b9cf65b0d4c8729e2
+  docs/models/components/saleschannels.md:
+    id: 9a811533a572
+    last_write_checksum: sha1:1726e35b64ae24796d851850d90095704a57d386
+    pristine_git_object: 23824c2de196ad75b02178abd5d080406f66fb9f
   docs/models/components/security.md:
     id: 54906b49ea28
     last_write_checksum: sha1:8bc89fa1b8d28ca44d56515e78e941abdb5f272b
@@ -485,6 +545,10 @@ trackedFiles:
     id: d129121a6d63
     last_write_checksum: sha1:4e0771e7bfa7790aaa8ed0063ecfcfaefd1166a8
     pristine_git_object: ef2d3f2dd28d7cd0b537024d9cbeac582b5390cb
+  docs/models/components/sourcetype.md:
+    id: 618ed8957b63
+    last_write_checksum: sha1:94077e0b07891d1244661d9f1dc542d78b594560
+    pristine_git_object: 349c6f5f27e86f75691ad6a58db929adc5fca600
   docs/models/components/status.md:
     id: e26b2fe7f53e
     last_write_checksum: sha1:c64608e5a37c315ba8ff1fa96cfa6fdb43aaba1b
@@ -507,8 +571,8 @@ trackedFiles:
     pristine_git_object: d3dbcae7f9ec42ee2b2c123cd320263ff2d89c2b
   docs/models/components/trigger.md:
     id: a5cba760fe3c
-    last_write_checksum: sha1:7adb6b4956557f1479ddfbfedfd4616912d56e51
-    pristine_git_object: a77dc584591a589ef2f8a11aa89555758a70399b
+    last_write_checksum: sha1:abe4b51b7e0dda04b90f8b5f0d47cd8b7a3b58c7
+    pristine_git_object: 742696c1831b652f85c48ad8f721659c4debd230
   docs/models/components/two.md:
     id: c50292f1feee
     last_write_checksum: sha1:278815e1e1fe839c3d7c275b54c53f35ebf7d7e4
@@ -519,8 +583,8 @@ trackedFiles:
     pristine_git_object: 918855ac5e4a6cf8c40191c53d63be3585d8e1ab
   docs/models/components/webhookevent.md:
     id: d393cc753930
-    last_write_checksum: sha1:9272eba427791ea1c4213c5fe1355124259a24e6
-    pristine_git_object: e080106683aedeffcbd94d7733f778aa2c35bb25
+    last_write_checksum: sha1:eb994fab3bda8e596081b3dbf9d6bdd1d650c1d7
+    pristine_git_object: cb2af0f9546fafc60c42ab188f345fa2178f25c1
   docs/models/errors/badrequest.md:
     id: c0d0c970baf3
     last_write_checksum: sha1:0a3ad92541214140f6647f1f0e79c110fbaddf29
@@ -567,8 +631,8 @@ trackedFiles:
     pristine_git_object: fd5d773cb88c44ba2dc1856847e8c870a0d17122
   docs/models/errors/internalservererrorerror.md:
     id: 4c8f1962ad77
-    last_write_checksum: sha1:33151d3e0f2d35a8fbde68470ca238afd33462dd
-    pristine_git_object: 11ad9a2bd8442e19817e73c5b0498d516c16d5ac
+    last_write_checksum: sha1:ca7c18987352e4f67fb67228f194e0393358f519
+    pristine_git_object: 53a90a56c11b17e9a55d2b7ad5885b88d5da1392
   docs/models/errors/inviteexpired.md:
     id: 7d3c553f2a11
     last_write_checksum: sha1:2f9248d4ec18808454ce8370e593a6b6363a27ae
@@ -603,8 +667,8 @@ trackedFiles:
     pristine_git_object: 33b22f8d0d8e5ae848a3583ce0664a4e6a322adb
   docs/models/errors/ratelimitexceedederror.md:
     id: 341d6b6d4fc9
-    last_write_checksum: sha1:cff1e1d77ef61b5df069c99ed47c357e8bd856e9
-    pristine_git_object: 70e06f286457e2a24ea0071ae1d40c75eaf1b394
+    last_write_checksum: sha1:eb403242a28e94f5d6e2c4fd9238faa802373cf7
+    pristine_git_object: 6bb3360e653656750ac62777efc5b6571c49e994
   docs/models/errors/unauthorized.md:
     id: 9b4414680030
     last_write_checksum: sha1:6ba4651124b1e93b0e2c3fe3ccf1bb48b206dd6d
@@ -669,14 +733,18 @@ trackedFiles:
     id: d2434216f8b1
     last_write_checksum: sha1:55139bfaa97fdb49e44dc772cc002fb792b4ba63
     pristine_git_object: f6ea44c0a60a77cca8db93162e602793c83f99d2
+  docs/models/operations/attachments.md:
+    id: 97a1e5ecf926
+    last_write_checksum: sha1:645658c94f2889a7b71714a2dc33b574cbc26d4d
+    pristine_git_object: dea1998923cdbed85f7e7fd63abb0f6f328ad590
   docs/models/operations/bannedreason.md:
     id: 63e2b4b788c0
     last_write_checksum: sha1:0ee940e77b93e657569f6e551cd7eed7ed23cb56
     pristine_git_object: 12f5099d4fe8e34531a94caff7c9fadf8c61ef8d
   docs/models/operations/banpartnerrequestbody.md:
     id: 85d2dcc8b76a
-    last_write_checksum: sha1:08df35cdd95ce756a395bd51dd5049f1d25df4d2
-    pristine_git_object: a8e91f9aaa8deb3dc0d2b1520704fc87ce330b1d
+    last_write_checksum: sha1:3c43062d06b79619866e3dd7edf1c9f4a64af44e
+    pristine_git_object: 33d17faadd7b32979b8893e186aacdf8a2c74739
   docs/models/operations/banpartnerresponsebody.md:
     id: 26fc252c9f6c
     last_write_checksum: sha1:7bc1081f340b91f2288c87fa7d013cc0559df44e
@@ -783,8 +851,28 @@ trackedFiles:
     pristine_git_object: 59133dfcb03a80067b40d6fda542ca6028234060
   docs/models/operations/createlinkrequestbody.md:
     id: 86f3565eb7cb
-    last_write_checksum: sha1:8f8866e3a5b3f581cb14e3426e214fb5b3aa7425
-    pristine_git_object: a7a6223736fd911c71fb4ed1cac69dba33930deb
+    last_write_checksum: sha1:5aa81c88109f6334f8dffc4c084b8de670ef5635
+    pristine_git_object: 24096f9893f75ef1487e4b9cd30f7392acdefa68
+  docs/models/operations/createmessageattachments.md:
+    id: 6b9bb1dff88d
+    last_write_checksum: sha1:f443e371d2860b82d09196782183197e6aa0f0bb
+    pristine_git_object: 677ca2576d5c803f0b49a95fa08001efb1cfbae7
+  docs/models/operations/createmessagepartner.md:
+    id: b4880129c992
+    last_write_checksum: sha1:b12df45dfd0b8f7561709ca68bbaeac7742c22ca
+    pristine_git_object: a1f6a0e2b7b0c973be85143a5d3c1fe8505863c6
+  docs/models/operations/createmessagerequestbody.md:
+    id: eddc18281f7a
+    last_write_checksum: sha1:9b915885099c9ea7225009bc08d30a9cd12de77c
+    pristine_git_object: fbc4257c54147b497babdd51dc16d75f25363d6b
+  docs/models/operations/createmessageresponsebody.md:
+    id: 74aa6612e3e1
+    last_write_checksum: sha1:12b6ebac88a9a511849c0bd5738e881816420735
+    pristine_git_object: be19d7deef2aab218d49ce0dc00500d804316a4b
+  docs/models/operations/createmessagesourcetype.md:
+    id: e6208a71986c
+    last_write_checksum: sha1:6820db656fc68748b220a4dfb9676d5e061f29bc
+    pristine_git_object: e4311f34cce4f9640a3b3ab86fa8f4ab4e9a1ea3
   docs/models/operations/createpartnerapplication.md:
     id: 30d36b45a35f
     last_write_checksum: sha1:19732c21692a18123187e26f6aae937a6a74c959
@@ -803,8 +891,8 @@ trackedFiles:
     pristine_git_object: 959e02697e997b9fc8e31396ed1ac82f244c53dc
   docs/models/operations/createpartnerlinkrequestbody.md:
     id: febe6fdd6895
-    last_write_checksum: sha1:1a98b55d92abe8100b73519d278c8dd234a3bb5c
-    pristine_git_object: d93b11b4a84ac9b5576d1d6c97828765764fe0ad
+    last_write_checksum: sha1:48204eb54e70971730a9c1f16a0287dfc8679cbe
+    pristine_git_object: 280955fded236d0fae186079be2e615972c20ee5
   docs/models/operations/createpartnerlinks.md:
     id: 1fd78f95d437
     last_write_checksum: sha1:7f136f9e2a4d29fbf53ff5a52a9ee0c2d6101215
@@ -895,8 +983,8 @@ trackedFiles:
     pristine_git_object: 2d45cc2e23c09d96c49399f72554e2069b0c0ce9
   docs/models/operations/deactivatepartnerrequestbody.md:
     id: 07357d7c8541
-    last_write_checksum: sha1:b4c12fab027c1d4e3577210b948bd4cdac74fd5d
-    pristine_git_object: 2923e7162c4844f4dba86fcf8c66bf0dcb5c6d2b
+    last_write_checksum: sha1:0ef1f0e3a91def0c90a12cbf2431744496e01a0d
+    pristine_git_object: 1cf566a0c8cfec632662923104de242fbfbcc6d8
   docs/models/operations/deactivatepartnerresponsebody.md:
     id: 5a8f4b5c061c
     last_write_checksum: sha1:37c1a9bd4786dabca7609762eab530843fe60eef
@@ -1015,8 +1103,8 @@ trackedFiles:
     pristine_git_object: 64604aa11b8607d893457e1e7e1205df69ac9dac
   docs/models/operations/getcustomersrequest.md:
     id: 4e8c14d14db7
-    last_write_checksum: sha1:c258b434d6bdcf8fd7dfaa71b34fdc794636737e
-    pristine_git_object: 2b6ac93904baf0dd20425b1b17ccc084a46bf0a1
+    last_write_checksum: sha1:d5c31019bd64e11a7b5d8de6e01c5e17bdabff16
+    pristine_git_object: 5e935d678cc8aa2c136f3c738c08c809f104df48
   docs/models/operations/getcustomersresponse.md:
     id: ceb691c24a06
     last_write_checksum: sha1:e6b292d9942d5c78a684b0700fde0b4e5d997d86
@@ -1191,8 +1279,8 @@ trackedFiles:
     pristine_git_object: 60511544138301cdb1128f78446ab1adab4f78ef
   docs/models/operations/listeventsrequest.md:
     id: 4c63e4d672e2
-    last_write_checksum: sha1:564248c85ce9991adf9d6beb59f91313ca6a353c
-    pristine_git_object: f1ea68258f3b5a4a7a4c490df4c9f883aed4369b
+    last_write_checksum: sha1:ec68031103c9b33c7c1f1b4b1e9e8a4a22ed3fca
+    pristine_git_object: 2fda2cecca3d9a2e47b3416cf4cfd6af2ffcf4ce
   docs/models/operations/listeventsresponsebody.md:
     id: 30e04cb250d3
     last_write_checksum: sha1:9cfdd7f0ab2fd5268752f2f55b7a46efd5813095
@@ -1237,6 +1325,30 @@ trackedFiles:
     id: adfeceeefb34
     last_write_checksum: sha1:472065f54d8e70c5ee3c60a24a2625cb39684244
     pristine_git_object: 99292cb1cb7e6c7c93e699d37eb01d9654752f24
+  docs/models/operations/listmessagespartner.md:
+    id: 2d581d50b557
+    last_write_checksum: sha1:b0c9f9c8f285aa256167ed527b8dfb44a0c55b56
+    pristine_git_object: 69da8da11273e3400887d1626a478bd88cffc11b
+  docs/models/operations/listmessagesrequest.md:
+    id: 2304e9129f41
+    last_write_checksum: sha1:b6a19f510510e4c0de450644b9fe7407fedcdfef
+    pristine_git_object: 52c4f57c9603bcf4d9cb29d341a68674d56ea3af
+  docs/models/operations/listmessagesresponsebody.md:
+    id: dc420c7828d5
+    last_write_checksum: sha1:d5f4a22ff34f7c88334b366fe49c5d3f0990daa2
+    pristine_git_object: 61d4e6cdd60aa6c99d381d04cf944d22a843f7d8
+  docs/models/operations/listmessagessourcetype.md:
+    id: 59b5c88a7bc8
+    last_write_checksum: sha1:7e465cc7c7ffb5f2e102452316e11f181e5d8ddb
+    pristine_git_object: 3b622035043e6208da5835f13dc52e5d142a153d
+  docs/models/operations/listnetworkpartnersqueryparamsortby.md:
+    id: 34eda31e9266
+    last_write_checksum: sha1:dd8e1b298cb4b45ca0bf3ab3746dcac0f64a57c5
+    pristine_git_object: e459f303e8dff39b5de779781aba2292d937d2a1
+  docs/models/operations/listnetworkpartnersrequest.md:
+    id: fcd3b4b0dc34
+    last_write_checksum: sha1:a84fd253b1087da079a0b79234b37042228c0aa8
+    pristine_git_object: 8f824ed6393cdeae2a133357bf7a7ad5a68133be
   docs/models/operations/listpartnersqueryparamsortby.md:
     id: 8ea059cad352
     last_write_checksum: sha1:32f276317918701c9cce7f61ce542063557def7f
@@ -1255,8 +1367,8 @@ trackedFiles:
     pristine_git_object: 2cec0408eeb83ac81325aff77f4830aadb55d12e
   docs/models/operations/listpartnersrequest.md:
     id: 349c06dcc3d5
-    last_write_checksum: sha1:adce4cdbe6c7c2da9c6216f73b710a47f0b539a5
-    pristine_git_object: d7ed12cb4a819696a8966057b4f04e847d7fe667
+    last_write_checksum: sha1:194e7f63df8ffc690fc56f15bdc856fd9d201bd9
+    pristine_git_object: ca6c19fe52bbc8a57f8045e497ad94e1abd662a0
   docs/models/operations/listpartnersresponsebody.md:
     id: e60469e13fe9
     last_write_checksum: sha1:fe3eace2ecf52b690412427931a7d90427de05f9
@@ -1295,8 +1407,8 @@ trackedFiles:
     pristine_git_object: 9d6686cc49976b303919de3228767d4bf8182860
   docs/models/operations/listpayoutsrequest.md:
     id: 6dd23fd73b18
-    last_write_checksum: sha1:0f16b3d43bb9fb8f30a5f68b63d84f5c9fe96277
-    pristine_git_object: f6dec111dcb9c9614c3a79343d40988200881e33
+    last_write_checksum: sha1:3b3046ede6a6d909605f257b51139f24c83a5f30
+    pristine_git_object: e736462009b01811c511b3a6f2127c5a2f01704f
   docs/models/operations/listpayoutsresponsebody.md:
     id: 7eac2cde93d6
     last_write_checksum: sha1:b1a8b88221091d412ee0879748d07e6423f1e435
@@ -1321,10 +1433,14 @@ trackedFiles:
     id: 48934d1096e7
     last_write_checksum: sha1:ea56eb8387a201d1b8b9ab40052a7ce3a1c970ce
     pristine_git_object: 50f9279ef93c34fe2c2b7641997dcb29f6884d52
+  docs/models/operations/listprogramapplicationsqueryparamstatus.md:
+    id: 8670188b5e9d
+    last_write_checksum: sha1:b28fd0fe94f0014e2b41cfe8bc98d5d264297bed
+    pristine_git_object: 9603ce529697b5941d10fd9cee04ba618904ce2d
   docs/models/operations/listprogramapplicationsrequest.md:
     id: 8b365babe743
-    last_write_checksum: sha1:38b077873dd145e84c6adb96ee402ed53bc99275
-    pristine_git_object: 8f5f55cdffdbc4d8f9ec35047c3e70cc05435705
+    last_write_checksum: sha1:f273c0cbcd08e4207faa206cf4ca9d9b06b954cc
+    pristine_git_object: 074649045d28fa09364788a846e6e30ca5a858f2
   docs/models/operations/listprogramapplicationsresponsebody.md:
     id: bf9cd1e84cdf
     last_write_checksum: sha1:b4fc6ec5b6df03d5b957b0f07048258b6b33dee1
@@ -1361,10 +1477,18 @@ trackedFiles:
     id: 8400b448e83a
     last_write_checksum: sha1:95b33ee5928f17d162a0ab526c73929607e60aa9
     pristine_git_object: c32e6544a57757e42f9fd2f3e312dc7d997bcc69
+  docs/models/operations/partnerids.md:
+    id: 53b4d9d7a7f3
+    last_write_checksum: sha1:4b910dbda05fb12e85f09957c4ebc763d630f801
+    pristine_git_object: 43f158fe642497a36b4b5d1e2524c3499edc7301
   docs/models/operations/paymentprocessor.md:
     id: 9aa57ef1a35a
     last_write_checksum: sha1:87954952bd99ad0802aba9fa791939e69c9ac20a
     pristine_git_object: 7a8b9ce9dd1c5e6aeec224420947051b780fbb72
+  docs/models/operations/platform.md:
+    id: f6ae3d188fac
+    last_write_checksum: sha1:d7e643ba0f17fb455e056b788c8d71f216bbfa21
+    pristine_git_object: 1611a291693b37048e477e6afce65190c733970c
   docs/models/operations/platforms.md:
     id: 0fa6e9d785e5
     last_write_checksum: sha1:3969b0945ea1dd9f9ecb21f11e282ff285af11f6
@@ -1399,8 +1523,8 @@ trackedFiles:
     pristine_git_object: 5fa53438f1cd7cc2447c6fa76d0d7ec949fe8cbc
   docs/models/operations/queryparamstatus.md:
     id: cf4731785401
-    last_write_checksum: sha1:ef850f863a18ac8293e15696fdef70262dfa8248
-    pristine_git_object: d8be2aa6a32bf8f64cd215a7fa0725a68e7a4a2d
+    last_write_checksum: sha1:00296f753049a55876c0f44e9f19d729d194cdca
+    pristine_git_object: e89689b3ccc14d656b8ba6de11a793536bc5fda0
   docs/models/operations/queryparamtagids.md:
     id: 6872958eb323
     last_write_checksum: sha1:7cfeeedc790c8e5ccd7c64fedeca103bfbaec7d1
@@ -1409,6 +1533,14 @@ trackedFiles:
     id: 04a8f8ee6f9b
     last_write_checksum: sha1:4eae523c5bf1e61e34ba4b23f4863c7c26324d73
     pristine_git_object: 2aa04e192ad929231919a77a3b77c90798d1d7f7
+  docs/models/operations/reactivatepartnerrequestbody.md:
+    id: 5b464bf816bc
+    last_write_checksum: sha1:bb6cf5840e04975a9a89bc64a299bb91b7e054db
+    pristine_git_object: 0d8444c76fec736e045ebccd8c4b35a1ab824122
+  docs/models/operations/reactivatepartnerresponsebody.md:
+    id: 16924d11eb57
+    last_write_checksum: sha1:f9e157e959142dbd1f88b058a94ee897a596b71e
+    pristine_git_object: fd50304a0574f594a525169a86c4b72ed1b602ff
   docs/models/operations/reapplicationtimeframe.md:
     id: e71c1c4708bb
     last_write_checksum: sha1:31152f07f1570f7dc1e93deec6c450014a8b1223
@@ -1463,20 +1595,20 @@ trackedFiles:
     pristine_git_object: 93ea59f09ca633e976366b85ea92b7e3203fcda6
   docs/models/operations/requestbody.md:
     id: f78af0833126
-    last_write_checksum: sha1:9fbf43dfd7ff482c907ba3261621581fc407ab7b
-    pristine_git_object: 113af3c68b997bfece0f65c7c123395618fe69cc
+    last_write_checksum: sha1:d160c1ea129d3206fad6e1593eab8222eeeba56a
+    pristine_git_object: f56a96ecd85b0a12f799440b7ae806c7f2f5fa8c
   docs/models/operations/requestbody1.md:
     id: 871009b490c3
-    last_write_checksum: sha1:45670c58f5c0f4a84151b8220b50dc17a95de019
-    pristine_git_object: 516db47cc3a14b76b3e4a93dd919b304f25df582
+    last_write_checksum: sha1:0cb1c5c2693756a1a5dc7b1b51aca8f99afe9cc4
+    pristine_git_object: b4ca737abfd2fd8597fac66e1f172478bea1a4d0
   docs/models/operations/requestbody2.md:
     id: 2456e22c3031
-    last_write_checksum: sha1:a671bcca124bf5516580345a2a7f873c85238f65
-    pristine_git_object: 1c1b3bbc29187f7609f15e911cae892172d201c7
+    last_write_checksum: sha1:040000c7e554a16d1948af9f3124042386dbfaab
+    pristine_git_object: 91c1f6794e17d3663cb314e68fd13fcf18539b4d
   docs/models/operations/requestbody3.md:
     id: f4bad0c7c5d5
-    last_write_checksum: sha1:4e2f037d253cd964e3bc941bbb39d47bb220bc0e
-    pristine_git_object: 9de7125696ccc41adddbd6c1525cae87b4bc2ba2
+    last_write_checksum: sha1:fcf461cd8a743926a71ade0d7f16bdb2342dd154
+    pristine_git_object: b6d7837e5a3899c80d1890ef93ebd47ffccce6a8
   docs/models/operations/requestbodycustomer.md:
     id: 383cdb67024c
     last_write_checksum: sha1:b78ceeab056cd43b3e9cb070d7aaa9f5c5e1bc3f
@@ -1523,8 +1655,8 @@ trackedFiles:
     pristine_git_object: 2cee6c27f2c59a6b254d0b93b4190afe3e62ef76
   docs/models/operations/retrieveanalyticsrequest.md:
     id: bfa89ce61897
-    last_write_checksum: sha1:b60716900a1919d958042a0a41295511722fa775
-    pristine_git_object: 9ca213d8370d7246a2b5a1d2bdd4be2397f93255
+    last_write_checksum: sha1:ac268b33e7a25faa46e7ff67066bd1c8240fbff8
+    pristine_git_object: ebd3c944ee3c033f020b55589ab5f630181afd2e
   docs/models/operations/retrieveanalyticsresponsebody.md:
     id: 41386a0b3f46
     last_write_checksum: sha1:7e01e0fdf2b85a2d6cbe0f8247c17d7d942ad336
@@ -1539,16 +1671,16 @@ trackedFiles:
     pristine_git_object: 0d80f471bb34827fdd75d73bf57fa9f9e8af748c
   docs/models/operations/retrievepartneranalyticsrequest.md:
     id: 449da1a0f7f1
-    last_write_checksum: sha1:73e4c6766f23a04edaca8c1c2b37b686ac0c82df
-    pristine_git_object: a6b6a158e0ef2ba43c7fc329765df29bbae526b2
+    last_write_checksum: sha1:48d58503f15d68874b88a56888f915aa8c473fce
+    pristine_git_object: 7d4a417e1dfc015e1318858c57f4ddaee7d1fecb
   docs/models/operations/retrievepartneranalyticsresponsebody.md:
     id: c49f6ba7e40e
     last_write_checksum: sha1:fa33f082cbf0e59b4147a3cac788ca25a1237abd
     pristine_git_object: fa557aa07c94dffca907496bd912bcd9c0fc403f
   docs/models/operations/retrievepartnerlinksrequest.md:
     id: 7c94726a71eb
-    last_write_checksum: sha1:44991a6944ab4ae00bf647ef2381e1f5fca20d19
-    pristine_git_object: 993f7f5385c20799a53add076cc37fd231d6b405
+    last_write_checksum: sha1:088b4737b3b790aaf441088ab72716eb3ce352ff
+    pristine_git_object: 0f43ce9a27ff279e34c180c29b9964ff144b54e4
   docs/models/operations/retrievepartnerlinksresponsebody.md:
     id: e92074320c7a
     last_write_checksum: sha1:d60dbe82e7deb7fd39d2c02d7e048a43082f1e02
@@ -1573,6 +1705,10 @@ trackedFiles:
     id: ae43af5a4bbd
     last_write_checksum: sha1:8448ac01405a1dfcce2d227f864f9c9145139ebf
     pristine_git_object: d5af572f0bf2fd9ffcd1fbebd57e7187b7a00883
+  docs/models/operations/sourcetype.md:
+    id: ba23271d7c4d
+    last_write_checksum: sha1:4d2bb31a2e349609f452ff6bfe240fdec4b8d0ba
+    pristine_git_object: 57097329b566abad55c04567e86f5cae6703c5e1
   docs/models/operations/status.md:
     id: a42267b6f2cb
     last_write_checksum: sha1:7a259ffc87f436b2b1f17bc93bbcbc332f2da906
@@ -1641,6 +1777,14 @@ trackedFiles:
     id: 8e39682ca85e
     last_write_checksum: sha1:1cf353c8450cb9200ad59b9b26572446fb9ad1b6
     pristine_git_object: 12e34d3ee44106c7dd211218e5bfea176c756ed8
+  docs/models/operations/unbanpartnerrequestbody.md:
+    id: fa1a6d546dbc
+    last_write_checksum: sha1:dd6570d858ab27d9166af8d8ae611b8a7b2ebf9d
+    pristine_git_object: 3835dea35cc504c89c23da672cccf6da35ca8733
+  docs/models/operations/unbanpartnerresponsebody.md:
+    id: f50960cf2ea7
+    last_write_checksum: sha1:88c5573287197fce2cd9742ab496335a83d3c796
+    pristine_git_object: 39f8dfb7ea431daa149ee82d9dafdc5b1494c8ad
   docs/models/operations/updatecommissioncustomer.md:
     id: 19d4c8993860
     last_write_checksum: sha1:dca3126dda8caa333e67d90d51f95a75b446f8fc
@@ -1741,6 +1885,22 @@ trackedFiles:
     id: 1d5fe2a8761d
     last_write_checksum: sha1:531b0c01137add967c16547acc3dcbd6ad6e650d
     pristine_git_object: a21afd112f3775a0e6995ff77f74447a55dd2c4c
+  docs/models/operations/updatepartnersgrouprequestbody.md:
+    id: d3a9e33f7078
+    last_write_checksum: sha1:80da475770713f552ad9fae7473c6bc8e582148c
+    pristine_git_object: a865ce4bbcc99aeffc66801222c3db9feae39710
+  docs/models/operations/updatepartnersgroupresponsebody.md:
+    id: aa1c34efef6c
+    last_write_checksum: sha1:ebd9b5e735f515efeab7080edba3c822b9d7cf2c
+    pristine_git_object: 6c09a055691e1122a9b60dbd7db62b631e0a42db
+  docs/models/operations/updatepartnertagsrequestbody.md:
+    id: 3a85beebd8ef
+    last_write_checksum: sha1:70c4f011318869ff1b3dfda3e1f5e180a82ce57c
+    pristine_git_object: 973cb2598cf1b6240069538e92040625d77af6af
+  docs/models/operations/updatepartnertagsresponsebody.md:
+    id: e8967835dd01
+    last_write_checksum: sha1:7edf195e392e74d2c95b74c4378749001a0159a9
+    pristine_git_object: 8a6cbd75eda861630b4252f2936724cffd476f04
   docs/models/operations/updatetagcolor.md:
     id: 3fa9037f5a3b
     last_write_checksum: sha1:b288fac43567bfe629760f0b76d492c8ad66f2be
@@ -1755,8 +1915,8 @@ trackedFiles:
     pristine_git_object: 622c55cf23d5f4e4b496ebf1300ba2cc224e70a2
   docs/models/operations/upsertlinkrequestbody.md:
     id: 0d76e93e8c6f
-    last_write_checksum: sha1:185a8cea24d633f7f6cff3765b68c91b21a5d39e
-    pristine_git_object: 5100e5110ee8b828112bc999e434d2a7b7d9d2d8
+    last_write_checksum: sha1:b5fec575840a27be6430502b54e5cd4e105d964f
+    pristine_git_object: ba53cc274bd83bdc1eecb50aed2519fd96dba4ec
   docs/models/operations/upsertlinktagids.md:
     id: 1847163c7243
     last_write_checksum: sha1:eae10308cee8576e4f407a1014633b6522b17c2c
@@ -1775,8 +1935,8 @@ trackedFiles:
     pristine_git_object: 821110e63402c564fd2e902a499df65b528219ad
   docs/models/operations/upsertpartnerlinkrequestbody.md:
     id: c979f5a7d50e
-    last_write_checksum: sha1:f5db14d0706a67ee84d767ee73a74acdd0d93cb6
-    pristine_git_object: a04083da0fdf69cafc62069830e40f3367bcbc03
+    last_write_checksum: sha1:3225d0f2c6630b6d87ef27e81d30a73b1e41d6d6
+    pristine_git_object: 1d30f57d86d4948a64ffda851302bad75de4104e
   docs/models/operations/upsertpartnerlinktagids.md:
     id: d5cd29a01c90
     last_write_checksum: sha1:0c7c0b6dd53e01d2d4fa443f437c46f506462f6a
@@ -1837,10 +1997,14 @@ trackedFiles:
     id: 8c355a557e3e
     last_write_checksum: sha1:772cf7b57973db232e4cccaa98255b5538a880bb
     pristine_git_object: 32f24525f29c6e57c517639f7b27d96ada84787d
+  docs/sdks/messages/README.md:
+    id: 3f1f6d38fc33
+    last_write_checksum: sha1:e1382ee0f36153d3e269737141e02b70a2137362
+    pristine_git_object: 79b6db597ca1611c5283cd7f736b81e94abd3210
   docs/sdks/partners/README.md:
     id: 85ac19d13270
-    last_write_checksum: sha1:d7930cfe9b493f399f2ac308f29c8b75dc64ed57
-    pristine_git_object: 3a7b0a8c15bf091fabb6e9bf8b6ee43c606bddbc
+    last_write_checksum: sha1:9518addf856dc18d35a8e9fa261adbeb18aec897
+    pristine_git_object: 4cc0f061ba698522eead9103d76f157213197fa4
   docs/sdks/payouts/README.md:
     id: 184ed4a74471
     last_write_checksum: sha1:34ab994bcbde69a61c3d864c52dcd1b876870420
@@ -1875,8 +2039,8 @@ trackedFiles:
     pristine_git_object: 0694fc0429fe2e082727e6847677957b9027e81e
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:86d10f33a7425ea19d649e5770806547d7fd4569
-    pristine_git_object: 02fc110bfa984256386cb6ef371eeb201249c1a5
+    last_write_checksum: sha1:1b6ea03f044e3e7c7a42e7cd4036156a1efeb8ea
+    pristine_git_object: 65c14107c743e7d8b990d76fa6bbad354d712b90
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:98ab0adc36f1ccd31422544b0dd94e008aa47804
@@ -1903,8 +2067,8 @@ trackedFiles:
     pristine_git_object: ea5bc2d7f189075f453b6e70c60f2eaa418ff18e
   src/dub/_version.py:
     id: 2e88e1f01047
-    last_write_checksum: sha1:220cb985839a6df0292e87b4866cfd51421f4c4d
-    pristine_git_object: ae7f63037d921af5ad30fa7cb428c2c3e2be72a3
+    last_write_checksum: sha1:2685f06377cd3ac456bcf2fd1d72bca524e9a15c
+    pristine_git_object: d87a70356d523673b1a5e9574ec18f0cefe79ae4
   src/dub/analytics.py:
     id: b7a4fa47e744
     last_write_checksum: sha1:483eac9a8044989991e4e6edf968ac9e8e0998cc
@@ -1953,14 +2117,18 @@ trackedFiles:
     id: 28d2ed488c1a
     last_write_checksum: sha1:efa865a66a3d32a81bd2e568f2974ae6a84b6e3b
     pristine_git_object: 43eeeea7f014612fb539a4e1c13de66f19a9a79c
+  src/dub/messages.py:
+    id: c81230455555
+    last_write_checksum: sha1:d8ff8efeb3ced5b9d9a0e9c540bbfbfa5d00e235
+    pristine_git_object: 83f70a5d81a2fa9deabc144c1797e91a7a5b42dc
   src/dub/models/__init__.py:
     id: 31596861c2a1
     last_write_checksum: sha1:9fcf8371021be56f3cea00eebcebb7f0f80fb131
     pristine_git_object: a8ba3e636207fe13ab7e1d1790061c0cb9cfa83e
   src/dub/models/components/__init__.py:
     id: cfa9c231496c
-    last_write_checksum: sha1:e123644be4732beaf3d58b9934c60d4974e16741
-    pristine_git_object: 400f91557cb00dad80c5bbe2ce7986ef1a3549cb
+    last_write_checksum: sha1:ce93c27923d938bd5103401b17fc3e500a77d9ad
+    pristine_git_object: bf999b0cafe53b3590a5ae637702c1f1a49c84d5
   src/dub/models/components/analyticsbrowsers.py:
     id: 2d7aed63032d
     last_write_checksum: sha1:2485c9d6aeae922efc2094230c323c2a64e7e896
@@ -2019,8 +2187,8 @@ trackedFiles:
     pristine_git_object: 065f5e1b303fcbb39f89c6ee3e73afd061a8adab
   src/dub/models/components/analyticstriggers.py:
     id: 324cadcdf250
-    last_write_checksum: sha1:823144dd9dba90dd2e11867c7ebf633e109d36e3
-    pristine_git_object: a8e5604770fdcd1b4c4b125bf53e40c1b2143db8
+    last_write_checksum: sha1:6191248aeae7af10b59ea966880b4f31b5ef3fe3
+    pristine_git_object: d667b4f38e355d68f6c126e8b4a1a608e7e6046c
   src/dub/models/components/commissioncreatedevent.py:
     id: b2f4948f1e5a
     last_write_checksum: sha1:572310b372f16bd50e257e8a7405c7f08299ca06
@@ -2051,8 +2219,8 @@ trackedFiles:
     pristine_git_object: 5aa6dfcad1f9b0f4a9bbe308764df8cd85d9ebeb
   src/dub/models/components/linkerrorschema.py:
     id: 1b6e28417f64
-    last_write_checksum: sha1:3aab0fc168159e4e5cb67a23510cb67fa4804047
-    pristine_git_object: 85bb618523d7bb1362c770a84c3369f199af1ad7
+    last_write_checksum: sha1:efedd40077c486a425b3baf3dc051fae72827558
+    pristine_git_object: 734c6f688de4634bd63b4e67571fd3092ca6d47c
   src/dub/models/components/linkschema.py:
     id: 95dbe341d40e
     last_write_checksum: sha1:dae7f9776389626cee152b022f70761f4d848826
@@ -2069,6 +2237,14 @@ trackedFiles:
     id: c3defe8645fa
     last_write_checksum: sha1:ecdf7fd0b67cfc2f68f3931eae00d29afaaac557
     pristine_git_object: 266937b7f45511afd43a88e75221a15081fa7bb5
+  src/dub/models/components/messagereceivedevent.py:
+    id: c0b4dd66fb61
+    last_write_checksum: sha1:36ae3e827d7faae499011713d830ae95cf2950ab
+    pristine_git_object: 775162405d492c84d5321c5f0cced0c93373f115
+  src/dub/models/components/networkpartner.py:
+    id: dbe71208e41f
+    last_write_checksum: sha1:bffbbfa04aa57f513c5e03c2417853dd47927736
+    pristine_git_object: 55878c202caa294206bc945e2dbb135da8000939
   src/dub/models/components/partneranalyticscount.py:
     id: 36ce3721a8b0
     last_write_checksum: sha1:45c79d55fd4b1303aa0bdb0a8d6b54681503bed0
@@ -2083,16 +2259,16 @@ trackedFiles:
     pristine_git_object: b470ceb985418b17ab07f03015a5453d5beb0ff2
   src/dub/models/components/partnerenrolledevent.py:
     id: 3f120ef09957
-    last_write_checksum: sha1:8ab1df29b77dd27b4f4b709838c7092a2ea5c075
-    pristine_git_object: d82088b784cb758937e3a6c67362870ed9cf647e
+    last_write_checksum: sha1:0eeea93c3d3d9aab1a95a0e5533ad4b2f67f0191
+    pristine_git_object: da451a29d29a3c0eecc91c8f80cfb1aab2278b9b
   src/dub/models/components/partnermergedevent.py:
     id: 25d352de99f7
     last_write_checksum: sha1:c7da5a6536c7da872eeebfdbd58e2e471a50b070
     pristine_git_object: 5882c7592246e09cae22014fcfc5f1705916ddc5
   src/dub/models/components/programapplicationcreatedevent.py:
     id: d773970d40f4
-    last_write_checksum: sha1:80fdb0faa9f3312124437fc58e335c7759513ac1
-    pristine_git_object: f9e1d026c140256c78381c2f1c9f3eec5e13d433
+    last_write_checksum: sha1:edb98238e3bdd69b2da9abad50cc6f427fd3a5d5
+    pristine_git_object: bcb1e3ab6a075f024f1ff534a2ef424f485b294f
   src/dub/models/components/programapplicationsubmittedevent.py:
     id: 100cda42b0c9
     last_write_checksum: sha1:191b5219913f7bc319cc90c81010f1055afcfc18
@@ -2107,8 +2283,8 @@ trackedFiles:
     pristine_git_object: 4d1f415c7f7ddb3c43e531d6f7fc87cfccaf1069
   src/dub/models/components/webhookevent.py:
     id: 2f8f8fa5e177
-    last_write_checksum: sha1:0a39abf00e53ae96b1babf78b63c8868f501db5d
-    pristine_git_object: 88881ca83e7b2e44d03b34c0119c757e9cb80682
+    last_write_checksum: sha1:196c5c6ee4a07cb1d09a129c7e809079624309f6
+    pristine_git_object: 16a441906955231eea258f01ea3632379a950aa4
   src/dub/models/errors/__init__.py:
     id: 8d9c913562c2
     last_write_checksum: sha1:94a268498f02eec912084ce27992550d68e7380a
@@ -2167,8 +2343,8 @@ trackedFiles:
     pristine_git_object: d3cc77a15be23f982e84b46f3e74e30e65656e94
   src/dub/models/operations/__init__.py:
     id: 933db6318765
-    last_write_checksum: sha1:88fd6e7dc723db4412254c3ef854bf99ed959e2c
-    pristine_git_object: d120b905a349aa7b181dae60eb529b85bec59835
+    last_write_checksum: sha1:bbcc9325d5728de660f084ef90666ac1133cb82d
+    pristine_git_object: 1599ea808668f851075f2e3327bb707f8cfbfb40
   src/dub/models/operations/approvebountysubmission.py:
     id: bb43baeb1a3f
     last_write_checksum: sha1:7bee9459897fc1014da1a7949ff324312225d180
@@ -2179,12 +2355,12 @@ trackedFiles:
     pristine_git_object: 22d53264fad086cc5684b4164b40f35fe55d918e
   src/dub/models/operations/banpartner.py:
     id: 444fc7f56f49
-    last_write_checksum: sha1:4de16a5ca0e2db7ef8c4e33a0f7c11ab50effef0
-    pristine_git_object: 6d519b1f0b8658e7a8c3f661c9a477881a608e3d
+    last_write_checksum: sha1:7a81ce580122b1e73671523dcc52f0f4516ddfc1
+    pristine_git_object: dbaa2b607ad01b7b09cf732c17216292cfb22037
   src/dub/models/operations/bulkcreatelinks.py:
     id: 37c0dd78e0cb
-    last_write_checksum: sha1:eff6f60bb01ac4016ebbf00d89f2dd7e448cc04a
-    pristine_git_object: c35233873ea7ade2188687965edafc81a494042a
+    last_write_checksum: sha1:5f4867d93ad0dfa77782e883d43ae3adf533d590
+    pristine_git_object: 7e5251b7bd6199e089a065d05ea9648fef906d81
   src/dub/models/operations/bulkdeletelinks.py:
     id: 356524ca1c82
     last_write_checksum: sha1:96075774f38c0e7be50f78288b6f7b5ef0460980
@@ -2203,8 +2379,8 @@ trackedFiles:
     pristine_git_object: ec847fe5a6cdae9d4ff7a264ad8814f5faac8e33
   src/dub/models/operations/createcommission.py:
     id: 810d6b61c8c5
-    last_write_checksum: sha1:1c3d98c1a3b40ba153bea805a83f38df536c13e8
-    pristine_git_object: ccc00570ee0daa00b5626c2729dbaca214fd9018
+    last_write_checksum: sha1:1f644632df41ba93b20260754b014783a32237da
+    pristine_git_object: 36e1aa93cdac257e52d5d5ae041a8b373c011fc2
   src/dub/models/operations/creatediscountcode.py:
     id: a3277c158e98
     last_write_checksum: sha1:a0dc73df9ccf4059e6810c6d7b2c347580c34741
@@ -2219,16 +2395,20 @@ trackedFiles:
     pristine_git_object: bea9d7886b2800bafe046e76ec8e794d69198864
   src/dub/models/operations/createlink.py:
     id: 79ab28c700f2
-    last_write_checksum: sha1:e1990d4a024ae09350ad2eed53b1f27be3d49310
-    pristine_git_object: 16e4e4cdb2f871cf1decfbeab61218858a9f3d83
+    last_write_checksum: sha1:26885ef74bcdf6509457677f4f462b46e447edfd
+    pristine_git_object: 549b41b7c683574ff86e6a7fc06689e331970275
+  src/dub/models/operations/createmessage.py:
+    id: 37df1050156e
+    last_write_checksum: sha1:cbb905b3ab4007099be4d8d0f5bb41b529379535
+    pristine_git_object: 8c7993cda7fe83f61d9c0b586b5c6c74c94f5616
   src/dub/models/operations/createpartner.py:
     id: 06fa07938a1b
     last_write_checksum: sha1:fced81d37ee2c7be083de12f4628120728135709
     pristine_git_object: 9467f09426aa9c9f9ec3de3677a044831659a508
   src/dub/models/operations/createpartnerlink.py:
     id: 8c33637a6d5d
-    last_write_checksum: sha1:c23ed67a78b4ed0e25cc75b2d4dfdcea5d3cf859
-    pristine_git_object: 42762009c3564850fea002102bf6dc8507163d8f
+    last_write_checksum: sha1:d226fb27cbd2e91c8c685ac7aef220c32d4343fd
+    pristine_git_object: 92378ebf5ef1a5cb7c8047abd503a51ddddd9729
   src/dub/models/operations/createreferralsembedtoken.py:
     id: caed15d0ebb0
     last_write_checksum: sha1:bc1ab3efbd1678b5f8a7fdb1632d1e124c5fc780
@@ -2239,8 +2419,8 @@ trackedFiles:
     pristine_git_object: 13d626f5fef6a7dbcbbc00dfb925ca94498366a3
   src/dub/models/operations/deactivatepartner.py:
     id: 84962921f2a3
-    last_write_checksum: sha1:2e1449a65dc648725408012a216f6f1a633e69c1
-    pristine_git_object: 082fed4283a48268316aa9745ac81128390a62e2
+    last_write_checksum: sha1:2e53960cb21045074ed3da380f6ff6e01bb881e0
+    pristine_git_object: fc09912aaa13abc752764b18090c526f64b6e7fd
   src/dub/models/operations/deletecustomer.py:
     id: 66fbd6421b59
     last_write_checksum: sha1:db8edfea40dd8bdb83f45850d0dc17430ce280c8
@@ -2271,8 +2451,8 @@ trackedFiles:
     pristine_git_object: 40ccf2ce230a2b42ef1ae01a5784e236402143a3
   src/dub/models/operations/getcustomers.py:
     id: d9523edc5502
-    last_write_checksum: sha1:00f23c51be964d4f89478736f9cd9db957d623ec
-    pristine_git_object: 784cf8349c2c991dfd2747e824f93c87738ce7ae
+    last_write_checksum: sha1:2b9da0eb6e5e7ce2f2ad8d9b42f71d6f0b82bf7d
+    pristine_git_object: 551ce06a9a6a29752d0f9e255bbba01c6ff0be3f
   src/dub/models/operations/getlinkinfo.py:
     id: 6bff19a3ed50
     last_write_checksum: sha1:cdc0a92b29b57357ed248b254b9fa35ef3bb74fd
@@ -2311,24 +2491,36 @@ trackedFiles:
     pristine_git_object: 24fb95e3e0c792affcc4e55b7ae2f40a0ea16bc4
   src/dub/models/operations/listevents.py:
     id: e65c95de179b
-    last_write_checksum: sha1:5df4808242dd0b3468c321f992a9eed2562212aa
-    pristine_git_object: 525140ec38c52393955ce4e1e092d454f6b424ee
+    last_write_checksum: sha1:565b804f0dd1031e014a312975802faf28488983
+    pristine_git_object: d375626f060655b88f6ba6f3a15743571ec39783
   src/dub/models/operations/listfolders.py:
     id: 42dbcd5bbad8
     last_write_checksum: sha1:695f2ccce59778230fff768e1e23a0b8c126ea3f
     pristine_git_object: 17739a6a101e71f4376f770a315b3a1e6e4ab9c3
+  src/dub/models/operations/listmessages.py:
+    id: a8c6fa113cb9
+    last_write_checksum: sha1:45fab58e42c9dcfa48ea953a709e43d0f6654fd7
+    pristine_git_object: 7a3e82727a0cceadf236a72c6b7e7a531d3b5a4a
+  src/dub/models/operations/listnetworkpartners.py:
+    id: ce2c5ae4d891
+    last_write_checksum: sha1:186904fbd38acb1b8c495691f9355dbc2ed9d79d
+    pristine_git_object: 373a8d015814bd54fc9b28688acec72f0cd699e2
   src/dub/models/operations/listpartners.py:
     id: f5459d336462
-    last_write_checksum: sha1:f5c3915a44f8f0a0938af5e5e8a999a85ebb8a4e
-    pristine_git_object: 926c785caada02ac4c717eb2e1402d66df7c8761
+    last_write_checksum: sha1:1746d1967ecd236f44892c3e12f647e1339d1a62
+    pristine_git_object: 159f0ab17621be224edc0ad139956cd50d806f0b
   src/dub/models/operations/listpayouts.py:
     id: d5cd6d0e4a39
-    last_write_checksum: sha1:872817169935c3abb52efe20f4063d254849b09f
-    pristine_git_object: cf13ffaf3ba894169bda271193c341944d8da8b1
+    last_write_checksum: sha1:0b93680992dbbc0ca40b7a72ef6303d2e8d72d9c
+    pristine_git_object: 7c7fba1f0aab3357d70b96a19d283a566d78c38e
   src/dub/models/operations/listprogramapplications.py:
     id: c6b69170ac61
-    last_write_checksum: sha1:2bd0b5f85991f499ea7b76dd5a8a34b9834e9cf1
-    pristine_git_object: 5faa930bec29539db6f1494a12fe49296ba5ce69
+    last_write_checksum: sha1:5a127d35d9a1c252982edee93a9b737da83c2587
+    pristine_git_object: e0dce2e14387b7cabe7b282ccdabe5d0e5ca4579
+  src/dub/models/operations/reactivatepartner.py:
+    id: 848ff0e5e7fd
+    last_write_checksum: sha1:ac8a88ed9d0a21c87221e0c0dda578651f99ba9f
+    pristine_git_object: 0ec575512c0dacaa5116671bb008dc447d119af0
   src/dub/models/operations/registerdomain.py:
     id: d228522511ae
     last_write_checksum: sha1:fbbe6fdfcd8e24236ea3a0026b1d4604f1036771
@@ -2343,16 +2535,16 @@ trackedFiles:
     pristine_git_object: 56031986d20e336469981d2dcb894222d9dfd936
   src/dub/models/operations/retrieveanalytics.py:
     id: d4bcf92cd8c8
-    last_write_checksum: sha1:db3dec231a03459e14753bfeb94494170b0f7e4f
-    pristine_git_object: 921ce96f805204bc2617138d53a48f21ed19bb10
+    last_write_checksum: sha1:4c0934528d96bb9bc7af1f92a93c05375b4766cd
+    pristine_git_object: ac083889fa2bf359972919d572e9a728aec4a3f6
   src/dub/models/operations/retrievepartneranalytics.py:
     id: 8889428b71f1
-    last_write_checksum: sha1:f6f8223ea08e8b514c3d18d707aa0be1e86b48f2
-    pristine_git_object: 7c0473f1ba53c510ed0a3ff09931006d3b89b76c
+    last_write_checksum: sha1:cd2620f340aff36861617bbe045d84493e4cab6a
+    pristine_git_object: 0c23b0ac517d06421313d2a65853a92227358750
   src/dub/models/operations/retrievepartnerlinks.py:
     id: c72f7fa74edd
-    last_write_checksum: sha1:0680ada73876cfb48f7341350e1aea4c6b029d8d
-    pristine_git_object: 3434ef5bef834aa940b876736bbf6ed601da3acb
+    last_write_checksum: sha1:1fbbcff90efb8242779d9eef37b6764b33d4902f
+    pristine_git_object: fde5669695dad8e86a56cbb1acff232274f57900
   src/dub/models/operations/tracklead.py:
     id: 973525c261fc
     last_write_checksum: sha1:5ff4ecd5aeda0e3dce30ddf188b13a86db57ee15
@@ -2361,6 +2553,10 @@ trackedFiles:
     id: 9a199b0a5b7f
     last_write_checksum: sha1:07244c5157cb5ec47d8a986c03c92c13f9b74c27
     pristine_git_object: 239722165d34ac61d340fbd32542ead262859670
+  src/dub/models/operations/unbanpartner.py:
+    id: 0944c0fd52aa
+    last_write_checksum: sha1:b08cf50a1dd072e05600e0f26d48d510be7b79f8
+    pristine_git_object: e0d8e5cb8ad0e0ffa329c42418e6e37b00c5a225
   src/dub/models/operations/updatecommission.py:
     id: 5efb92f68d93
     last_write_checksum: sha1:9ac41c12bfdab673ef77e9493c53351efbfa86d9
@@ -2381,22 +2577,30 @@ trackedFiles:
     id: ddb2b605f252
     last_write_checksum: sha1:3c2f278d805acd98170b667f7be7851837f92d68
     pristine_git_object: e12bb4151ab0a6a4295747a5f893200d5be956d1
+  src/dub/models/operations/updatepartnersgroup.py:
+    id: 86b09b5036d1
+    last_write_checksum: sha1:b15a507b571c7b2368bc129d2816169369457da7
+    pristine_git_object: 530b6ac54b04e04d8d2434e19d61768a6f7095d7
+  src/dub/models/operations/updatepartnertags.py:
+    id: 19168af3f3d6
+    last_write_checksum: sha1:eff452dc1859fda72590ae13ba1f5d5fe6f500de
+    pristine_git_object: 275bb594a51cb7bf545af487d435663a3cebae20
   src/dub/models/operations/updatetag.py:
     id: 697a0792bc00
     last_write_checksum: sha1:3f8c48775e5690631d22f79449ed30d6430e0055
     pristine_git_object: e3d792b342d283b0ed4a8b855da9f9344c4ce23e
   src/dub/models/operations/upsertlink.py:
     id: fe7eaac2a034
-    last_write_checksum: sha1:513f535b0b5281a698ca4be92c640ea986f62dd1
-    pristine_git_object: 3b0315e8e516b3c8835f5a0f772fd9504e6fce4d
+    last_write_checksum: sha1:8978af6c0f1f267673312171dd2164bd465129f5
+    pristine_git_object: a1c4d52f0c70a269ca6c620e4149d305df4a2d18
   src/dub/models/operations/upsertpartnerlink.py:
     id: 6eab8b4bb5c5
-    last_write_checksum: sha1:249e4b9ded6e633b00c888fbc46915ba5cea7325
-    pristine_git_object: 2a1eb28e5cb8025385477a7aa0192eacf8250a11
+    last_write_checksum: sha1:14bada15ec15fb7a772d4ae2e4b146ed803ca386
+    pristine_git_object: d8c587ff86351fdcbfdedc3f37ceb65812de8d22
   src/dub/partners.py:
     id: eb45bbf562e5
-    last_write_checksum: sha1:45ba7299c847db14345839d29e53e849d2654028
-    pristine_git_object: 260250d6db4007315150b637fc5bf3ff3dae3e9d
+    last_write_checksum: sha1:666d3e35a891d92103ea09b7135e1738da626378
+    pristine_git_object: 7592f603441a3dd354d56a64d9a02d5f33208af8
   src/dub/payouts.py:
     id: 4f948a5d29de
     last_write_checksum: sha1:79031c2acb8636ba2135e9627adf9d274a836a60
@@ -2415,8 +2619,8 @@ trackedFiles:
     pristine_git_object: d1b350ba6fe464273ee1313379042262086ce11d
   src/dub/sdk.py:
     id: 5d28a0e32a00
-    last_write_checksum: sha1:646bc2bf1e162b3dce76d074b38469f977bf68dc
-    pristine_git_object: c3ef54f68f54bf2799ca4c112b31f8f2febcdffa
+    last_write_checksum: sha1:1b28d7fd10267ecb2c76615376dc73554aa8cc3a
+    pristine_git_object: 4a91d9ce69d3b8f81a5878160697638e11dbe131
   src/dub/sdkconfiguration.py:
     id: fa9f969a69de
     last_write_checksum: sha1:22402c25c87674d65277af59eb3239f2e9744db3
@@ -4283,9 +4487,185 @@ examples:
           application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit_exceeded"}}
         "500":
           application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server_error"}}
+  listNetworkPartners:
+    speakeasy-default-list-network-partners:
+      parameters:
+        query:
+          status: "discover"
+          sortBy: "relevance"
+          page: 1
+          pageSize: 50
+      responses:
+        "200":
+          application/json: [{"id": "<id>", "name": "<value>", "companyName": "Bogisich, Emard and Kreiger", "country": "Guam", "profileType": "company", "image": "https://picsum.photos/seed/DwIRJw8/3747/3853", "createdAt": "1732599547826", "networkStatus": "banned", "identityVerificationStatus": "review", "identityVerifiedAt": null, "starredAt": null, "invitedAt": "<value>", "ignoredAt": null, "recruitedAt": "<value>", "categories": ["Consumer"], "platforms": []}]
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  unbanPartner:
+    speakeasy-default-unban-partner:
+      responses:
+        "200":
+          application/json: {"partnerId": "<id>"}
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  reactivatePartner:
+    speakeasy-default-reactivate-partner:
+      responses:
+        "200":
+          application/json: {"partnerId": "<id>"}
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  updatePartnerTags:
+    speakeasy-default-update-partner-tags:
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: {"added": 3998.56, "removed": 8211.09}
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  updatePartnersGroup:
+    speakeasy-default-update-partners-group:
+      requestBody:
+        application/json: {"groupId": "<id>"}
+      responses:
+        "200":
+          application/json: {"count": 977.26}
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  listMessages:
+    speakeasy-default-list-messages:
+      parameters:
+        query:
+          endingBefore: "msg_1KAP4CDPBSVMMBMH9XX3YZZ0Z"
+          startingAfter: "msg_1KAP4CDPBSVMMBMH9XX3YZZ0Z"
+          pageSize: 50
+      responses:
+        "200":
+          application/json: [{"id": "<id>", "text": "<value>", "readInApp": "<value>", "readInEmail": "<value>", "createdAt": "1719414467608", "updatedAt": "1735617490107", "attachments": [], "sourceType": "partner", "partner": {"id": "<id>", "name": "<value>", "email": "Green26@hotmail.com", "image": "https://picsum.photos/seed/zNGpadwyb/1228/703"}}]
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
+  createMessage:
+    speakeasy-default-create-message:
+      responses:
+        "201":
+          application/json: {"id": "<id>", "text": "<value>", "readInApp": "<value>", "readInEmail": "<value>", "createdAt": "1734560913407", "updatedAt": "1735677403070", "attachments": [{"name": "<value>", "size": 5020.27, "type": "<value>", "url": "https://ill-restaurant.name/"}], "sourceType": "program", "partner": {"id": "<id>", "name": "<value>", "email": null, "image": "https://loremflickr.com/2731/3580?lock=8649285761211579"}}
+        "400":
+          application/json: {"error": {"code": "bad_request", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#bad-request"}}
+        "401":
+          application/json: {"error": {"code": "unauthorized", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unauthorized"}}
+        "403":
+          application/json: {"error": {"code": "forbidden", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#forbidden"}}
+        "404":
+          application/json: {"error": {"code": "not_found", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#not-found"}}
+        "409":
+          application/json: {"error": {"code": "conflict", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#conflict"}}
+        "410":
+          application/json: {"error": {"code": "invite_expired", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#invite-expired"}}
+        "422":
+          application/json: {"error": {"code": "unprocessable_entity", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#unprocessable-entity"}}
+        "429":
+          application/json: {"error": {"code": "rate_limit_exceeded", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#rate-limit-exceeded"}}
+        "500":
+          application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Python SDK Changes:\n* `dub.partners.list()`:  `response.[]` **Changed** (Breaking ⚠️)\n* `dub.partners.create()`: \n  *  `request` **Changed**\n  *  `response` **Changed** (Breaking ⚠️)\n* `dub.program_applications.list()`:  `response.[].partner` **Changed** (Breaking ⚠️)\n* `dub.partners.ban()`:  `request` **Changed**\n* `dub.program_applications.approve()`:  `request` **Changed**\n* `dub.commissions.list()`:  `response.[].partner.network_status` **Added**\n* `dub.commissions.update()`: \n  *  `request.request_body.status.enum(hold)` **Added**\n  *  `response.partner.network_status` **Added**\n* `dub.commissions.update_many()`: \n  *  `request.status.enum(hold)` **Added**\n* `dub.payouts.list()`:  `response.[].partner.network_status` **Added**\n* `dub.embed_tokens.referrals()`: \n  *  `request.partner` **Changed**\n* `dub.qr_codes.get()`: \n  *  `request` **Changed**\n  *  `response.status[200].content[image/svg+xml` **Added**\n"
+releaseNotes: "## Python SDK Changes:\n* `dub.links.create()`: \n  *  `request.key_length` **Changed** (Breaking ⚠️)\n* `dub.links.create_many()`: \n  *  `request[].key_length` **Changed** (Breaking ⚠️)\n  *  `response.[].union(LinkErrorSchema).code.enum(service_unavailable)` **Added** (Breaking ⚠️)\n* `dub.links.upsert()`: \n  *  `request.key_length` **Changed** (Breaking ⚠️)\n* `dub.analytics.retrieve()`:  `response.union(Array<AnalyticsTriggers>)[].trigger.enum(direct)` **Added** (Breaking ⚠️)\n* `dub.partners.list_network()`: **Added**\n* `dub.partners.unban()`: **Added**\n* `dub.partners.reactivate()`: **Added**\n* `dub.partners.update_tags()`: **Added**\n* `dub.partners.update_group()`: **Added**\n* `dub.messages.list()`: **Added**\n* `dub.messages.create()`: **Added**\n* `dub.payouts.list()`: \n  *  `request.partner_tag_id` **Added**\n"
 generatedFiles:
   - .gitattributes
   - .vscode/settings.json

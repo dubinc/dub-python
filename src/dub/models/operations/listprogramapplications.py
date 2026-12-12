@@ -25,7 +25,7 @@ class ListProgramApplicationsQueryParamSortOrder(str, Enum):
     DESC = "desc"
 
 
-class QueryParamStatus(str, Enum):
+class ListProgramApplicationsQueryParamStatus(str, Enum):
     r"""Filter applications by status. One of `pending`, `approved`, or `rejected`. Defaults to `pending`."""
 
     PENDING = "pending"
@@ -42,7 +42,7 @@ class ListProgramApplicationsRequestTypedDict(TypedDict):
     r"""The sort order. The default is `desc`."""
     search: NotRequired[str]
     r"""Filter applications by name, email, or company name. Partial matches are supported. An exact partner ID is also matched."""
-    status: NotRequired[QueryParamStatus]
+    status: NotRequired[ListProgramApplicationsQueryParamStatus]
     r"""Filter applications by status. One of `pending`, `approved`, or `rejected`. Defaults to `pending`."""
     page: NotRequired[int]
     r"""The page number for pagination. The first page is `1`."""
@@ -78,9 +78,9 @@ class ListProgramApplicationsRequest(BaseModel):
     r"""Filter applications by name, email, or company name. Partial matches are supported. An exact partner ID is also matched."""
 
     status: Annotated[
-        Optional[QueryParamStatus],
+        Optional[ListProgramApplicationsQueryParamStatus],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
-    ] = QueryParamStatus.PENDING
+    ] = ListProgramApplicationsQueryParamStatus.PENDING
     r"""Filter applications by status. One of `pending`, `approved`, or `rejected`. Defaults to `pending`."""
 
     page: Annotated[
