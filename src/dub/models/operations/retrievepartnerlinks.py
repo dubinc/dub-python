@@ -19,7 +19,7 @@ from typing_extensions import Annotated, NotRequired, TypedDict
 
 class RetrievePartnerLinksRequestTypedDict(TypedDict):
     partner_id: NotRequired[Nullable[str]]
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
     tenant_id: NotRequired[Nullable[str]]
     r"""The ID of the partner in your system. If both `partnerId` and `tenantId` are not provided, an error will be thrown."""
 
@@ -30,7 +30,7 @@ class RetrievePartnerLinksRequest(BaseModel):
         pydantic.Field(alias="partnerId"),
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = UNSET
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
 
     tenant_id: Annotated[
         OptionalNullable[str],

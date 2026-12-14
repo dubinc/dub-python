@@ -265,7 +265,7 @@ class CreatePartnerLinkLinkProps(BaseModel):
 
 class CreatePartnerLinkRequestBodyTypedDict(TypedDict):
     partner_id: NotRequired[Nullable[str]]
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
     tenant_id: NotRequired[Nullable[str]]
     r"""The ID of the partner in your system. If both `partnerId` and `tenantId` are not provided, an error will be thrown."""
     url: NotRequired[Nullable[str]]
@@ -282,7 +282,7 @@ class CreatePartnerLinkRequestBody(BaseModel):
     partner_id: Annotated[OptionalNullable[str], pydantic.Field(alias="partnerId")] = (
         UNSET
     )
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
 
     tenant_id: Annotated[OptionalNullable[str], pydantic.Field(alias="tenantId")] = (
         UNSET

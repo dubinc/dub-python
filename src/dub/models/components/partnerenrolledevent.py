@@ -21,7 +21,7 @@ class PartnerEnrolledEventEvent(str, Enum):
     PARTNER_ENROLLED = "partner.enrolled"
 
 
-class NetworkStatus(str, Enum):
+class PartnerEnrolledEventNetworkStatus(str, Enum):
     r"""The partner's network status on Dub."""
 
     DRAFT = "draft"
@@ -223,7 +223,7 @@ class PartnerEnrolledEventDataTypedDict(TypedDict):
     r"""The partner's country (required for tax purposes)."""
     company_name: Nullable[str]
     r"""If the partner profile type is a company, this is the partner's legal company name."""
-    network_status: NetworkStatus
+    network_status: PartnerEnrolledEventNetworkStatus
     r"""The partner's network status on Dub."""
     default_payout_method: Nullable[DefaultPayoutMethod]
     r"""The partner's default payout method. Connect: Bank account payouts via Stripe Connect; Stablecoin: USDC payouts directly to a crypto wallet; PayPal: Payouts via PayPal"""
@@ -330,7 +330,9 @@ class PartnerEnrolledEventData(BaseModel):
     company_name: Annotated[Nullable[str], pydantic.Field(alias="companyName")]
     r"""If the partner profile type is a company, this is the partner's legal company name."""
 
-    network_status: Annotated[NetworkStatus, pydantic.Field(alias="networkStatus")]
+    network_status: Annotated[
+        PartnerEnrolledEventNetworkStatus, pydantic.Field(alias="networkStatus")
+    ]
     r"""The partner's network status on Dub."""
 
     default_payout_method: Annotated[

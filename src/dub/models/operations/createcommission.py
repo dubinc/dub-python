@@ -226,7 +226,7 @@ class RequestBody3TypedDict(TypedDict):
     stripe_invoices_to_import: NotRequired[Nullable[StripeInvoicesToImportTypedDict]]
     r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
     date_: NotRequired[Nullable[str]]
-    r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided."""
+    r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided. Cannot be after today (UTC). A later time today is saved as the current time."""
     sale: NotRequired[Nullable[SaleTypedDict]]
     r"""The sale event object to associate the commission with."""
     import_stripe_invoices: NotRequired[Nullable[bool]]
@@ -270,7 +270,7 @@ class RequestBody3(BaseModel):
     r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
 
     date_: Annotated[OptionalNullable[str], pydantic.Field(alias="date")] = UNSET
-    r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided."""
+    r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided. Cannot be after today (UTC). A later time today is saved as the current time."""
 
     sale: OptionalNullable[Sale] = UNSET
     r"""The sale event object to associate the commission with."""
@@ -521,7 +521,7 @@ class RequestBody2TypedDict(TypedDict):
     link_id: NotRequired[Nullable[str]]
     r"""The partner link ID to associate the commission with. If not provided, default to the link with the most revenue."""
     date_: NotRequired[Nullable[str]]
-    r"""The date and time of the lead event. If not provided, defaults to the current date and time."""
+    r"""The date and time of the lead event. If not provided, defaults to the current date and time. Cannot be after today (UTC). A later time today is saved as the current time."""
     lead: NotRequired[Nullable[LeadTypedDict]]
     r"""The lead event object to associate the commission with."""
     lead_event_date: NotRequired[Nullable[str]]
@@ -548,7 +548,7 @@ class RequestBody2(BaseModel):
     r"""The partner link ID to associate the commission with. If not provided, default to the link with the most revenue."""
 
     date_: Annotated[OptionalNullable[str], pydantic.Field(alias="date")] = UNSET
-    r"""The date and time of the lead event. If not provided, defaults to the current date and time."""
+    r"""The date and time of the lead event. If not provided, defaults to the current date and time. Cannot be after today (UTC). A later time today is saved as the current time."""
 
     lead: OptionalNullable[Lead] = UNSET
     r"""The lead event object to associate the commission with."""
@@ -634,7 +634,7 @@ class RequestBody1TypedDict(TypedDict):
     amount: float
     r"""The commission earnings amount in cents. Use a negative amount to create a clawback."""
     date_: NotRequired[Nullable[str]]
-    r"""If not provided, the current date will be used."""
+    r"""If not provided, the current date will be used. Cannot be after today (UTC). A later time today is saved as the current time."""
     description: NotRequired[Nullable[str]]
     r"""The description of the commission. Required for clawbacks (negative `amount`). May be a known clawback reason (`order_canceled`, `fraud`, `terms_violation`, `tracking_error`, `payment_failed`, `ineligible_partner`, `duplicate_commission`) or an arbitrary string (max 190 characters)."""
 
@@ -649,7 +649,7 @@ class RequestBody1(BaseModel):
     r"""The commission earnings amount in cents. Use a negative amount to create a clawback."""
 
     date_: Annotated[OptionalNullable[str], pydantic.Field(alias="date")] = UNSET
-    r"""If not provided, the current date will be used."""
+    r"""If not provided, the current date will be used. Cannot be after today (UTC). A later time today is saved as the current time."""
 
     description: OptionalNullable[str] = UNSET
     r"""The description of the commission. Required for clawbacks (negative `amount`). May be a known clawback reason (`order_canceled`, `fraud`, `terms_violation`, `tracking_error`, `payment_failed`, `ineligible_partner`, `duplicate_commission`) or an arbitrary string (max 190 characters)."""

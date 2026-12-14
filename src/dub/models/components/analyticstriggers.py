@@ -15,17 +15,18 @@ from typing_extensions import Annotated, NotRequired, TypedDict
 
 
 class Trigger(str, Enum):
-    r"""The type of trigger method: link click or QR scan"""
+    r"""The type of trigger method: link click, QR scan, page view, deep link or direct attribution"""
 
     QR = "qr"
     LINK = "link"
     PAGEVIEW = "pageview"
     DEEPLINK = "deeplink"
+    DIRECT = "direct"
 
 
 class AnalyticsTriggersTypedDict(TypedDict):
     trigger: Trigger
-    r"""The type of trigger method: link click or QR scan"""
+    r"""The type of trigger method: link click, QR scan, page view, deep link or direct attribution"""
     clicks: NotRequired[float]
     r"""The number of clicks from this trigger method"""
     leads: NotRequired[float]
@@ -38,7 +39,7 @@ class AnalyticsTriggersTypedDict(TypedDict):
 
 class AnalyticsTriggers(BaseModel):
     trigger: Trigger
-    r"""The type of trigger method: link click or QR scan"""
+    r"""The type of trigger method: link click, QR scan, page view, deep link or direct attribution"""
 
     clicks: Optional[float] = 0.0
     r"""The number of clicks from this trigger method"""
