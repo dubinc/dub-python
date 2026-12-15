@@ -63,7 +63,7 @@ class ProgramApplicationCreatedEventType(str, Enum):
     TIKTOK = "tiktok"
 
 
-class PlatformsTypedDict(TypedDict):
+class ProgramApplicationCreatedEventPlatformsTypedDict(TypedDict):
     type: ProgramApplicationCreatedEventType
     identifier: str
     verified_at: Nullable[str]
@@ -75,7 +75,7 @@ class PlatformsTypedDict(TypedDict):
     r"""Video views for YouTube, or impressions for other social profiles."""
 
 
-class Platforms(BaseModel):
+class ProgramApplicationCreatedEventPlatforms(BaseModel):
     type: ProgramApplicationCreatedEventType
 
     identifier: str
@@ -160,7 +160,9 @@ class ProgramApplicationCreatedEventPartnerTypedDict(TypedDict):
     r"""The partner's Instagram username (e.g. `johndoe`)."""
     tiktok: NotRequired[Nullable[str]]
     r"""The partner's TikTok username (e.g. `johndoe`)."""
-    platforms: NotRequired[Nullable[List[PlatformsTypedDict]]]
+    platforms: NotRequired[
+        Nullable[List[ProgramApplicationCreatedEventPlatformsTypedDict]]
+    ]
     r"""The partner's website and social profiles, including when each was verified and audience stats (subscribers, views, and posts)."""
 
 
@@ -227,7 +229,7 @@ class ProgramApplicationCreatedEventPartner(BaseModel):
     tiktok: OptionalNullable[str] = UNSET
     r"""The partner's TikTok username (e.g. `johndoe`)."""
 
-    platforms: OptionalNullable[List[Platforms]] = UNSET
+    platforms: OptionalNullable[List[ProgramApplicationCreatedEventPlatforms]] = UNSET
     r"""The partner's website and social profiles, including when each was verified and audience stats (subscribers, views, and posts)."""
 
     @model_serializer(mode="wrap")
@@ -387,7 +389,7 @@ class ProgramApplicationCreatedEvent(BaseModel):
 
 
 try:
-    Platforms.model_rebuild()
+    ProgramApplicationCreatedEventPlatforms.model_rebuild()
 except NameError:
     pass
 try:

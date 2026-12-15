@@ -17,7 +17,7 @@ from typing_extensions import Annotated, NotRequired, TypedDict
 
 class DeactivatePartnerRequestBodyTypedDict(TypedDict):
     partner_id: NotRequired[Nullable[str]]
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
     tenant_id: NotRequired[Nullable[str]]
     r"""The ID of the partner in your system. If both `partnerId` and `tenantId` are not provided, an error will be thrown."""
 
@@ -26,7 +26,7 @@ class DeactivatePartnerRequestBody(BaseModel):
     partner_id: Annotated[OptionalNullable[str], pydantic.Field(alias="partnerId")] = (
         UNSET
     )
-    r"""The ID of the partner to create a link for. Will take precedence over `tenantId` if provided."""
+    r"""The ID of the partner. Will take precedence over `tenantId` if provided."""
 
     tenant_id: Annotated[OptionalNullable[str], pydantic.Field(alias="tenantId")] = (
         UNSET

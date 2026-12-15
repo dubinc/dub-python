@@ -1,6 +1,6 @@
 # Trigger
 
-The type of trigger method: link click or QR scan
+The type of trigger method: link click, QR scan, page view, deep link or direct attribution
 
 ## Example Usage
 
@@ -19,3 +19,4 @@ value = Trigger.QR
 | `LINK`     | link       |
 | `PAGEVIEW` | pageview   |
 | `DEEPLINK` | deeplink   |
+| `DIRECT`   | direct     |

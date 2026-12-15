@@ -72,7 +72,7 @@ class ListPartnersRequestTypedDict(TypedDict):
     tenant_id: NotRequired[str]
     r"""Filter the partner list based on the partner's `tenantId`. The value must be a string. Combines with the other filters."""
     search: NotRequired[str]
-    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported."""
+    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported. Wrap the query in double quotes to match whole words only, so `\"john\"` does not match `johnny`."""
     page: NotRequired[int]
     r"""The page number for pagination. The first page is `1`."""
     page_size: NotRequired[int]
@@ -130,7 +130,7 @@ class ListPartnersRequest(BaseModel):
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported."""
+    r"""A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported. Wrap the query in double quotes to match whole words only, so `\"john\"` does not match `johnny`."""
 
     page: Annotated[
         Optional[int],
