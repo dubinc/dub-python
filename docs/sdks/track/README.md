@@ -75,10 +75,12 @@ with Dub(
 ) as d_client:
 
     res = d_client.track.sale(request={
-        "customer_external_id": "<id>",
-        "amount": 594903,
-        "event_name": "Invoice paid",
-        "lead_event_name": "Cloned template 1481267",
+        "request_body": {
+            "customer_external_id": "<id>",
+            "amount": 594903,
+            "event_name": "Invoice paid",
+            "lead_event_name": "Cloned template 1481267",
+        },
     })
 
     # Handle response
@@ -88,10 +90,10 @@ with Dub(
 
 ### Parameters
 
-| Parameter                                                                          | Type                                                                               | Required                                                                           | Description                                                                        |
-| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| `request`                                                                          | [operations.TrackSaleRequestBody](../../models/operations/tracksalerequestbody.md) | :heavy_check_mark:                                                                 | The request object to use for the request.                                         |
-| `retries`                                                                          | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)                   | :heavy_minus_sign:                                                                 | Configuration to override the default retry behavior of the client.                |
+| Parameter                                                                  | Type                                                                       | Required                                                                   | Description                                                                |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| `request`                                                                  | [operations.TrackSaleRequest](../../models/operations/tracksalerequest.md) | :heavy_check_mark:                                                         | The request object to use for the request.                                 |
+| `retries`                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.md)           | :heavy_minus_sign:                                                         | Configuration to override the default retry behavior of the client.        |
 
 ### Response
 

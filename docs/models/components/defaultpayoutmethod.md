@@ -19,3 +19,4 @@ value = DefaultPayoutMethod.CONNECT
 | `STABLECOIN` | stablecoin   |
 | `PAYPAL`     | paypal       |
 | `TREMENDOUS` | tremendous   |
+| `WIRE`       | wire         |

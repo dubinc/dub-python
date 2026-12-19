@@ -1667,3 +1667,13 @@ Based on:
 - [python v0.40.1] .
 ### Releases
 - [PyPI v0.40.1] https://pypi.org/project/dub/0.40.1 - .
+
+## 2026-12-19 04:36:18
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v0.40.2] .
+### Releases
+- [PyPI v0.40.2] https://pypi.org/project/dub/0.40.2 - .

@@ -20,7 +20,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetLinksResponse]:
-        r"""List all links
+        r"""List links
 
         Retrieve a paginated list of links for the authenticated workspace.
 
@@ -178,7 +178,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetLinksResponse]:
-        r"""List all links
+        r"""List links
 
         Retrieve a paginated list of links for the authenticated workspace.
 
@@ -594,7 +594,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> float:
-        r"""Retrieve links count
+        r"""Count links
 
         Retrieve the number of links for the authenticated workspace.
 
@@ -714,7 +714,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> float:
-        r"""Retrieve links count
+        r"""Count links
 
         Retrieve the number of links for the authenticated workspace.
 

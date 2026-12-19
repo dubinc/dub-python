@@ -4,7 +4,7 @@
 
 ### Available Operations
 
-* [list_submissions](#list_submissions) - List bounty submissions
+* [list_submissions](#list_submissions) - List submissions for a bounty
 * [approve_submission](#approve_submission) - Approve a bounty submission
 * [reject_submission](#reject_submission) - Reject a bounty submission
 

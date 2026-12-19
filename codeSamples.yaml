@@ -1394,10 +1394,12 @@ actions:
             ) as d_client:
 
                 res = d_client.track.sale(request={
-                    "customer_external_id": "<id>",
-                    "amount": 594903,
-                    "event_name": "Invoice paid",
-                    "lead_event_name": "Cloned template 1481267",
+                    "request_body": {
+                        "customer_external_id": "<id>",
+                        "amount": 594903,
+                        "event_name": "Invoice paid",
+                        "lead_event_name": "Cloned template 1481267",
+                    },
                 })
 
                 # Handle response

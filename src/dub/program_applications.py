@@ -22,7 +22,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListProgramApplicationsResponseBody]:
-        r"""List all program applications
+        r"""List program applications
 
         Retrieve a paginated list of applications for your partner program. Filter by `status` to list pending, approved, or rejected applications.
 
@@ -147,7 +147,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListProgramApplicationsResponseBody]:
-        r"""List all program applications
+        r"""List program applications
 
         Retrieve a paginated list of applications for your partner program. Filter by `status` to list pending, approved, or rejected applications.
 
@@ -272,7 +272,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.ApproveProgramApplicationResponseBody:
-        r"""Approve a partner application
+        r"""Approve a program application
 
         Approve a pending partner application to your program. The partner will be enrolled in the specified group and notified of the approval.
 
@@ -404,7 +404,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.ApproveProgramApplicationResponseBody:
-        r"""Approve a partner application
+        r"""Approve a program application
 
         Approve a pending partner application to your program. The partner will be enrolled in the specified group and notified of the approval.
 
@@ -536,7 +536,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.RejectProgramApplicationResponseBody:
-        r"""Reject a partner application
+        r"""Reject a program application
 
         Reject a pending partner application to your program. The partner will be notified via email that their application was not approved.
 
@@ -668,7 +668,7 @@ class ProgramApplications(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> operations.RejectProgramApplicationResponseBody:
-        r"""Reject a partner application
+        r"""Reject a program application
 
         Reject a pending partner application to your program. The partner will be notified via email that their application was not approved.
 

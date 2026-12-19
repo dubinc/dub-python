@@ -21,7 +21,7 @@ class Events(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListEventsResponseBody]:
-        r"""List all events
+        r"""List events
 
         Retrieve a paginated list of events for the authenticated workspace.
 
@@ -143,7 +143,7 @@ class Events(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListEventsResponseBody]:
-        r"""List all events
+        r"""List events
 
         Retrieve a paginated list of events for the authenticated workspace.
 
