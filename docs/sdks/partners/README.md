@@ -4,12 +4,12 @@
 
 ### Available Operations
 
-* [list](#list) - List all partners
+* [list](#list) - List partners
 * [create](#create) - Create or update a partner
-* [retrieve_links](#retrieve_links) - Retrieve a partner's links.
+* [retrieve_links](#retrieve_links) - List links for a partner
 * [create_link](#create_link) - Create a link for a partner
 * [upsert_link](#upsert_link) - Upsert a link for a partner
-* [list_network](#list_network) - List all partners in the network
+* [list_network](#list_network) - List partners in the network
 * [analytics](#analytics) - Retrieve analytics for a partner
 * [ban](#ban) - Ban a partner
 * [unban](#unban) - Unban a partner

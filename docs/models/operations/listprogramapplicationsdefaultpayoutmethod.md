@@ -19,3 +19,4 @@ value = ListProgramApplicationsDefaultPayoutMethod.CONNECT
 | `STABLECOIN` | stablecoin   |
 | `PAYPAL`     | paypal       |
 | `TREMENDOUS` | tremendous   |
+| `WIRE`       | wire         |

@@ -21,7 +21,7 @@ class Folders(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.FolderSchema]:
-        r"""List all folders
+        r"""List folders
 
         Retrieve a paginated list of folders for the authenticated workspace.
 
@@ -141,7 +141,7 @@ class Folders(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.FolderSchema]:
-        r"""List all folders
+        r"""List folders
 
         Retrieve a paginated list of folders for the authenticated workspace.
 

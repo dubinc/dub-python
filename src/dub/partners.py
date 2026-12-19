@@ -21,7 +21,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListPartnersResponseBody]:
-        r"""List all partners
+        r"""List partners
 
         List all partners for a partner program.
 
@@ -143,7 +143,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListPartnersResponseBody]:
-        r"""List all partners
+        r"""List partners
 
         List all partners for a partner program.
 
@@ -534,7 +534,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.RetrievePartnerLinksResponseBody]:
-        r"""Retrieve a partner's links.
+        r"""List links for a partner
 
         Retrieve a partner's links by their partner ID or tenant ID.
 
@@ -657,7 +657,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.RetrievePartnerLinksResponseBody]:
-        r"""Retrieve a partner's links.
+        r"""List links for a partner
 
         Retrieve a partner's links by their partner ID or tenant ID.
 
@@ -1308,7 +1308,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.NetworkPartner]:
-        r"""List all partners in the network
+        r"""List partners in the network
 
         List the partners in the Dub partner network for your program. The partner network must be enabled for the program.
 
@@ -1429,7 +1429,7 @@ class Partners(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.NetworkPartner]:
-        r"""List all partners in the network
+        r"""List partners in the network
 
         List the partners in the Dub partner network for your program. The partner network must be enabled for the program.
 

@@ -22,7 +22,7 @@ class Bounties(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListBountySubmissionsResponseBody]:
-        r"""List bounty submissions
+        r"""List submissions for a bounty
 
         List all submissions for a specific bounty in your partner program.
 
@@ -145,7 +145,7 @@ class Bounties(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListBountySubmissionsResponseBody]:
-        r"""List bounty submissions
+        r"""List submissions for a bounty
 
         List all submissions for a specific bounty in your partner program.
 

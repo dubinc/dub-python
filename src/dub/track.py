@@ -269,12 +269,9 @@ class Track(BaseSDK):
     def sale(
         self,
         *,
-        request: Optional[
-            Union[
-                operations.TrackSaleRequestBody,
-                operations.TrackSaleRequestBodyTypedDict,
-            ]
-        ] = None,
+        request: Union[
+            operations.TrackSaleRequest, operations.TrackSaleRequestTypedDict
+        ],
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -301,10 +298,8 @@ class Track(BaseSDK):
             base_url = self._get_url(base_url, url_variables)
 
         if not isinstance(request, BaseModel):
-            request = utils.unmarshal(
-                request, Optional[operations.TrackSaleRequestBody]
-            )
-        request = cast(Optional[operations.TrackSaleRequestBody], request)
+            request = utils.unmarshal(request, operations.TrackSaleRequest)
+        request = cast(operations.TrackSaleRequest, request)
 
         req = self._build_request(
             method="POST",
@@ -320,7 +315,11 @@ class Track(BaseSDK):
             http_headers=http_headers,
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request, False, True, "json", Optional[operations.TrackSaleRequestBody]
+                request.request_body if request is not None else None,
+                False,
+                True,
+                "json",
+                Optional[operations.TrackSaleRequestBody],
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
@@ -397,12 +396,9 @@ class Track(BaseSDK):
     async def sale_async(
         self,
         *,
-        request: Optional[
-            Union[
-                operations.TrackSaleRequestBody,
-                operations.TrackSaleRequestBodyTypedDict,
-            ]
-        ] = None,
+        request: Union[
+            operations.TrackSaleRequest, operations.TrackSaleRequestTypedDict
+        ],
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -429,10 +425,8 @@ class Track(BaseSDK):
             base_url = self._get_url(base_url, url_variables)
 
         if not isinstance(request, BaseModel):
-            request = utils.unmarshal(
-                request, Optional[operations.TrackSaleRequestBody]
-            )
-        request = cast(Optional[operations.TrackSaleRequestBody], request)
+            request = utils.unmarshal(request, operations.TrackSaleRequest)
+        request = cast(operations.TrackSaleRequest, request)
 
         req = self._build_request_async(
             method="POST",
@@ -448,7 +442,11 @@ class Track(BaseSDK):
             http_headers=http_headers,
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request, False, True, "json", Optional[operations.TrackSaleRequestBody]
+                request.request_body if request is not None else None,
+                False,
+                True,
+                "json",
+                Optional[operations.TrackSaleRequestBody],
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
