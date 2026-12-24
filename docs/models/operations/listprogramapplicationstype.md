@@ -6,6 +6,8 @@
 from dub.models.operations import ListProgramApplicationsType
 
 value = ListProgramApplicationsType.WEBSITE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

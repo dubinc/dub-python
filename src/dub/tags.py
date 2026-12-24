@@ -19,7 +19,7 @@ class Tags(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.LinkTagSchemaOutput]:
-        r"""List all tags
+        r"""List tags
 
         Retrieve a paginated list of tags for the authenticated workspace.
 
@@ -139,7 +139,7 @@ class Tags(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[components.LinkTagSchemaOutput]:
-        r"""List all tags
+        r"""List tags
 
         Retrieve a paginated list of tags for the authenticated workspace.
 

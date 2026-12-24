@@ -8,6 +8,8 @@ Whether your program or the partner sent the message.
 from dub.models.operations import ListMessagesSourceType
 
 value = ListMessagesSourceType.PROGRAM
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

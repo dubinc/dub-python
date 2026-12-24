@@ -8,6 +8,8 @@ The partner's default payout method. Connect: Bank account payouts via Stripe Co
 from dub.models.operations import CreatePartnerDefaultPayoutMethod
 
 value = CreatePartnerDefaultPayoutMethod.CONNECT
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 
@@ -19,3 +21,4 @@ value = CreatePartnerDefaultPayoutMethod.CONNECT
 | `STABLECOIN` | stablecoin   |
 | `PAYPAL`     | paypal       |
 | `TREMENDOUS` | tremendous   |
+| `WIRE`       | wire         |

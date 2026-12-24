@@ -6,6 +6,8 @@
 from dub.models.components import NetworkPartnerType
 
 value = NetworkPartnerType.WEBSITE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

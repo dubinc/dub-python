@@ -8,6 +8,8 @@ The partner's profile type on Dub.
 from dub.models.components import ProfileType
 
 value = ProfileType.INDIVIDUAL
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

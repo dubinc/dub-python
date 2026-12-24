@@ -8,6 +8,8 @@ The color of the tag.
 from dub.models.components import Color
 
 value = Color.RED
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

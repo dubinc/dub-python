@@ -8,6 +8,8 @@ The partner's network status on Dub.
 from dub.models.components import PartnerEnrolledEventNetworkStatus
 
 value = PartnerEnrolledEventNetworkStatus.DRAFT
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

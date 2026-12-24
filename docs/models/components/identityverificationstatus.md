@@ -8,6 +8,8 @@ The partner's identity verification status. Null means not yet initiated.
 from dub.models.components import IdentityVerificationStatus
 
 value = IdentityVerificationStatus.STARTED
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

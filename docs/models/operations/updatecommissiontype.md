@@ -8,6 +8,8 @@ The type of commission. Can be `click`, `lead`, `sale`, `referral`, or `custom`.
 from dub.models.operations import UpdateCommissionType
 
 value = UpdateCommissionType.CLICK
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

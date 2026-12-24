@@ -21,7 +21,7 @@ class Payouts(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListPayoutsResponseBody]:
-        r"""List all payouts
+        r"""List payouts
 
         Retrieve a paginated list of payouts for your partner program.
 
@@ -143,7 +143,7 @@ class Payouts(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListPayoutsResponseBody]:
-        r"""List all payouts
+        r"""List payouts
 
         Retrieve a paginated list of payouts for your partner program.
 

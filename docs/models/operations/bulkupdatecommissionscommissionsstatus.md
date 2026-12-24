@@ -8,6 +8,8 @@ The current status of the commission.
 from dub.models.operations import BulkUpdateCommissionsCommissionsStatus
 
 value = BulkUpdateCommissionsCommissionsStatus.PENDING
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

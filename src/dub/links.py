@@ -20,7 +20,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetLinksResponse]:
-        r"""List all links
+        r"""List links
 
         Retrieve a paginated list of links for the authenticated workspace.
 
@@ -178,7 +178,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetLinksResponse]:
-        r"""List all links
+        r"""List links
 
         Retrieve a paginated list of links for the authenticated workspace.
 
@@ -594,7 +594,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> float:
-        r"""Retrieve links count
+        r"""Count links
 
         Retrieve the number of links for the authenticated workspace.
 
@@ -714,7 +714,7 @@ class Links(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> float:
-        r"""Retrieve links count
+        r"""Count links
 
         Retrieve the number of links for the authenticated workspace.
 
@@ -2347,7 +2347,7 @@ class Links(BaseSDK):
     ) -> components.LinkSchema:
         r"""Upsert a link
 
-        Upsert a link for the authenticated workspace by its URL. If a link with the same URL already exists, return it (or update it if there are any changes). Otherwise, a new link will be created.
+        Upsert a link for the authenticated workspace by its URL. If a link with the same URL already exists, return it (or update it if there are any changes). Otherwise, a new link will be created. If you pass a `partnerId` (or a `programId` with a `tenantId`), a link of that partner is matched first, then a link that has no partner. Links of other partners are not matched. If you pass a `tenantId` without a `programId`, a partner's link is matched only if the link has that `tenantId`, or if the link has no `tenantId` and its partner has it.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method
@@ -2475,7 +2475,7 @@ class Links(BaseSDK):
     ) -> components.LinkSchema:
         r"""Upsert a link
 
-        Upsert a link for the authenticated workspace by its URL. If a link with the same URL already exists, return it (or update it if there are any changes). Otherwise, a new link will be created.
+        Upsert a link for the authenticated workspace by its URL. If a link with the same URL already exists, return it (or update it if there are any changes). Otherwise, a new link will be created. If you pass a `partnerId` (or a `programId` with a `tenantId`), a link of that partner is matched first, then a link that has no partner. Links of other partners are not matched. If you pass a `tenantId` without a `programId`, a partner's link is matched only if the link has that `tenantId`, or if the link has no `tenantId` and its partner has it.
 
         :param request: The request object to send.
         :param retries: Override the default retry configuration for this method

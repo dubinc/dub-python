@@ -21,7 +21,7 @@ class Messages(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListMessagesResponseBody]:
-        r"""List all messages
+        r"""List messages
 
         Retrieve a paginated list of direct messages between your partner program and its partners, newest first.
 
@@ -143,7 +143,7 @@ class Messages(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> List[operations.ListMessagesResponseBody]:
-        r"""List all messages
+        r"""List messages
 
         Retrieve a paginated list of direct messages between your partner program and its partners, newest first.
 

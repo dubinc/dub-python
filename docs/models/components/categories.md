@@ -6,6 +6,8 @@
 from dub.models.components import Categories
 
 value = Categories.AI
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

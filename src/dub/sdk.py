@@ -30,7 +30,6 @@ if TYPE_CHECKING:
     from dub.partners import Partners
     from dub.payouts import Payouts
     from dub.program_applications import ProgramApplications
-    from dub.qr_codes import QRCodes
     from dub.tags import Tags
     from dub.track import Track
 
@@ -52,7 +51,6 @@ class Dub(BaseSDK):
     commissions: "Commissions"
     payouts: "Payouts"
     embed_tokens: "EmbedTokens"
-    qr_codes: "QRCodes"
     bounties: "Bounties"
     messages: "Messages"
     _sub_sdk_map = {
@@ -70,7 +68,6 @@ class Dub(BaseSDK):
         "commissions": ("dub.commissions", "Commissions"),
         "payouts": ("dub.payouts", "Payouts"),
         "embed_tokens": ("dub.embed_tokens", "EmbedTokens"),
-        "qr_codes": ("dub.qr_codes", "QRCodes"),
         "bounties": ("dub.bounties", "Bounties"),
         "messages": ("dub.messages", "Messages"),
     }

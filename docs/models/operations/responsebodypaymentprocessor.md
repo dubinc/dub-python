@@ -8,6 +8,8 @@ The payment processor via which the sale was made.
 from dub.models.operations import ResponseBodyPaymentProcessor
 
 value = ResponseBodyPaymentProcessor.STRIPE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

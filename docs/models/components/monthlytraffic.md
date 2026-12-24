@@ -8,6 +8,8 @@ The partner's monthly traffic.
 from dub.models.components import MonthlyTraffic
 
 value = MonthlyTraffic.ZERO_TO_ONE_THOUSAND
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 
