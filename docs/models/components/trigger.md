@@ -8,6 +8,8 @@ The type of trigger method: link click, QR scan, page view, deep link or direct 
 from dub.models.components import Trigger
 
 value = Trigger.QR
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

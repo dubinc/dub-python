@@ -8,6 +8,8 @@ If the partner was banned from the program, this is the reason for the ban.
 from dub.models.operations import CreatePartnerBannedReason
 
 value = CreatePartnerBannedReason.TOS_VIOLATION
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

@@ -8,6 +8,8 @@ The current status of the commission.
 from dub.models.components import CommissionCreatedEventStatus
 
 value = CommissionCreatedEventStatus.PENDING
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

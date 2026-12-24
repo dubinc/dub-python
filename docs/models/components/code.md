@@ -8,6 +8,8 @@ The error code.
 from dub.models.components import Code
 
 value = Code.BAD_REQUEST
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

@@ -22,7 +22,7 @@ class Domains(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.ListDomainsResponse]:
-        r"""List all domains
+        r"""List domains
 
         Retrieve a paginated list of domains for the authenticated workspace.
 
@@ -172,7 +172,7 @@ class Domains(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.ListDomainsResponse]:
-        r"""List all domains
+        r"""List domains
 
         Retrieve a paginated list of domains for the authenticated workspace.
 

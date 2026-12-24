@@ -8,6 +8,8 @@ The partner's network status on Dub.
 from dub.models.operations import ListPayoutsNetworkStatus
 
 value = ListPayoutsNetworkStatus.DRAFT
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

@@ -8,6 +8,8 @@ Preset reason when the application was rejected.
 from dub.models.operations import CreatePartnerRejectionReason
 
 value = CreatePartnerRejectionReason.NEEDS_MORE_DETAIL
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

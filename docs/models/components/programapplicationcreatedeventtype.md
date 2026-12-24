@@ -6,6 +6,8 @@
 from dub.models.components import ProgramApplicationCreatedEventType
 
 value = ProgramApplicationCreatedEventType.WEBSITE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

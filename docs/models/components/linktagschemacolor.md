@@ -8,6 +8,8 @@ The color of the tag.
 from dub.models.components import LinkTagSchemaColor
 
 value = LinkTagSchemaColor.RED
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

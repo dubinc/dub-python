@@ -22,7 +22,7 @@ class Customers(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetCustomersResponse]:
-        r"""List all customers
+        r"""List customers
 
         Retrieve a paginated list of customers for the authenticated workspace.
 
@@ -181,7 +181,7 @@ class Customers(BaseSDK):
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
     ) -> Optional[operations.GetCustomersResponse]:
-        r"""List all customers
+        r"""List customers
 
         Retrieve a paginated list of customers for the authenticated workspace.
 

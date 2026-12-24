@@ -8,6 +8,8 @@ The status of the partner's enrollment in the program.
 from dub.models.components import Status
 
 value = Status.PENDING
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

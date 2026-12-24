@@ -8,6 +8,8 @@ The status of the submission
 from dub.models.operations import RejectBountySubmissionStatus
 
 value = RejectBountySubmissionStatus.DRAFT
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

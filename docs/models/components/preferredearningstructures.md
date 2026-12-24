@@ -6,6 +6,8 @@
 from dub.models.components import PreferredEarningStructures
 
 value = PreferredEarningStructures.REVENUE_SHARE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

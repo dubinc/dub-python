@@ -6,6 +6,8 @@
 from dub.models.components import SalesChannels
 
 value = SalesChannels.BLOGS
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

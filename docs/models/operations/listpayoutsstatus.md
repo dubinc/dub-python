@@ -6,6 +6,8 @@
 from dub.models.operations import ListPayoutsStatus
 
 value = ListPayoutsStatus.PENDING
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

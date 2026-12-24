@@ -6,6 +6,8 @@
 from dub.models.operations import UpdateCustomerType
 
 value = UpdateCustomerType.PERCENTAGE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

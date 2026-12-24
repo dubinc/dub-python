@@ -8,6 +8,8 @@ The workspace-level access level settings for the folder. Default is `write` whi
 from dub.models.components import AccessLevel
 
 value = AccessLevel.WRITE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

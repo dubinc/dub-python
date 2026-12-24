@@ -6,6 +6,8 @@
 from dub.models.components import DiscountCodeWebhookEventType
 
 value = DiscountCodeWebhookEventType.PERCENTAGE
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 

@@ -10,6 +10,7 @@ from dub.types import (
     current_exclude_none,
     serialize_with_info,
 )
+from dub.types.basemodel import current_filtered_dump
 from dub.utils import get_discriminator
 from enum import Enum
 import pydantic
@@ -70,12 +71,13 @@ class RequestBodyCustomer(BaseModel):
         optional_fields = set(["email", "name", "avatar", "stripeCustomerId"])
         nullable_fields = set(["email", "name", "avatar", "stripeCustomerId"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -101,13 +103,13 @@ class StripeInvoicesToImport1(str, Enum):
 StripeInvoicesToImportTypedDict = TypeAliasType(
     "StripeInvoicesToImportTypedDict", Union[StripeInvoicesToImport1, List[str]]
 )
-r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
+r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. If the customer has no email after the request, it is taken from the customer's latest paid Stripe invoice that has one. If the request sends no `customer.name` and the customer has no name yet, the invoice's customer name is used instead of the email or a random name."""
 
 
 StripeInvoicesToImport = TypeAliasType(
     "StripeInvoicesToImport", Union[StripeInvoicesToImport1, List[str]]
 )
-r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
+r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. If the customer has no email after the request, it is taken from the customer's latest paid Stripe invoice that has one. If the request sends no `customer.name` and the customer has no name yet, the invoice's customer name is used instead of the email or a random name."""
 
 
 class RequestBodyPaymentProcessor(str, Enum):
@@ -184,12 +186,13 @@ class Sale(BaseModel):
         nullable_fields = set(["amount", "invoiceId", "metadata"])
         null_default_fields = set(["invoiceId"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -224,7 +227,7 @@ class RequestBody3TypedDict(TypedDict):
     discount_code: NotRequired[Nullable[str]]
     r"""The partner discount code to resolve the associated link. Use this when the link ID is unknown. Cannot be provided together with `linkId`."""
     stripe_invoices_to_import: NotRequired[Nullable[StripeInvoicesToImportTypedDict]]
-    r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
+    r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. If the customer has no email after the request, it is taken from the customer's latest paid Stripe invoice that has one. If the request sends no `customer.name` and the customer has no name yet, the invoice's customer name is used instead of the email or a random name."""
     date_: NotRequired[Nullable[str]]
     r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided. Cannot be after today (UTC). A later time today is saved as the current time."""
     sale: NotRequired[Nullable[SaleTypedDict]]
@@ -267,7 +270,7 @@ class RequestBody3(BaseModel):
         OptionalNullable[StripeInvoicesToImport],
         pydantic.Field(alias="stripeInvoicesToImport"),
     ] = UNSET
-    r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. Omitted `customer.email` and `customer.name` are taken from the customer's latest paid Stripe invoice that has them."""
+    r"""Import paid Stripe invoices for the customer and create a commission for each. Pass `all` to import every unimported, paid invoice, or an array of Stripe invoice IDs to import only those invoices. Refunded invoices are not imported. When not provided, create a single manual sale event using `sale.amount`. If the customer has no email after the request, it is taken from the customer's latest paid Stripe invoice that has one. If the request sends no `customer.name` and the customer has no name yet, the invoice's customer name is used instead of the email or a random name."""
 
     date_: Annotated[OptionalNullable[str], pydantic.Field(alias="date")] = UNSET
     r"""Only used when `stripeInvoicesToImport` is not provided. The date of the manual sale event. Defaults to the current date and time if not provided. Cannot be after today (UTC). A later time today is saved as the current time."""
@@ -358,12 +361,13 @@ class RequestBody3(BaseModel):
             ]
         )
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -434,12 +438,13 @@ class Customer(BaseModel):
         optional_fields = set(["email", "name", "avatar", "stripeCustomerId"])
         nullable_fields = set(["email", "name", "avatar", "stripeCustomerId"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -486,12 +491,13 @@ class Lead(BaseModel):
         optional_fields = set(["eventName", "metadata"])
         nullable_fields = set(["eventName", "metadata"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -599,12 +605,13 @@ class RequestBody2(BaseModel):
             ]
         )
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (
@@ -662,12 +669,13 @@ class RequestBody1(BaseModel):
         optional_fields = set(["date", "description"])
         nullable_fields = set(["date", "description"])
         exclude_none = current_exclude_none()
+        skip_filtered = exclude_none is False or current_filtered_dump()
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias if f.alias is not None else n
-            if k not in serialized and n not in serialized and exclude_none is False:
+            if k not in serialized and n not in serialized and skip_filtered:
                 continue
             val = serialized.get(k, serialized.get(n))
             is_nullable_and_explicitly_set = (

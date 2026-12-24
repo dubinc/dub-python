@@ -8,6 +8,8 @@ The type of commission. Can be `click`, `lead`, `sale`, `referral`, or `custom`.
 from dub.models.components import CommissionCreatedEventType
 
 value = CommissionCreatedEventType.CLICK
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 ```
 
 
