@@ -259,7 +259,7 @@ class TrackSaleSale(BaseModel):
 
 
 class TrackSaleResponseBodyTypedDict(TypedDict):
-    r"""A sale was tracked."""
+    r"""A sale was tracked. `customer` and `sale` can be `null` when an invoice ID or idempotency key is repeated."""
 
     event_name: str
     customer: Nullable[TrackSaleCustomerTypedDict]
@@ -267,7 +267,7 @@ class TrackSaleResponseBodyTypedDict(TypedDict):
 
 
 class TrackSaleResponseBody(BaseModel):
-    r"""A sale was tracked."""
+    r"""A sale was tracked. `customer` and `sale` can be `null` when an invoice ID or idempotency key is repeated."""
 
     event_name: Annotated[str, pydantic.Field(alias="eventName")]
 
